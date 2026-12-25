@@ -190,6 +190,33 @@ button{font:inherit;color:inherit;cursor:pointer}
   </sc-if>
 
   <!-- ESCENA 2 · LOS CUATRO FLUJOS (PANORAMA) -->
+  <!-- ESCENA · LAS SEIS BASES: qué guarda cada una, qué herramientas la usan y cómo pasa el dato de una a otra -->
+  <sc-if value="{{ sBases }}" hint-placeholder-val="{{ false }}">
+    <div style="position:absolute;inset:0;padding:6cqw 6cqw 6.4cqw;box-sizing:border-box;display:flex;flex-direction:column">
+      <div style="flex:none"><div style="font-size:1cqw;letter-spacing:.02em;color:var(--accent-color);font-weight:700;animation:fd .6s var(--e) both">Cómo se conecta</div>
+      <div style="font-family:'Sora',sans-serif;font-weight:700;font-size:2.6cqw;color:var(--text-primary);margin-top:.5cqw;animation:fu .7s var(--e) .1s both">Seis bases, conectadas entre sí.</div></div>
+      <div style="flex:1;min-height:0;display:flex;margin-top:2.2cqw"><div style="width:22cqw;flex:none;box-sizing:border-box;border-radius:1.5cqw;padding:1.5cqw 1.6cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);box-shadow:0 4px 14px rgba(44,44,44,.05);display:flex;flex-direction:column;animation:fu .6s var(--e) 0.25s both"><span style="display:flex;align-items:center;gap:.8cqw"><span class="material-symbols-outlined" style="font-size:1.9cqw;color:var(--accent-color)">precision_manufacturing</span><span style="font-family:'Sora',sans-serif;font-weight:700;font-size:1.1cqw;color:var(--accent-hover)">Producción</span></span><span style="font-family:'Sora',sans-serif;font-weight:700;font-size:1.45cqw;line-height:1.25;color:var(--text-primary);margin-top:1.5cqw">Lo que se fabrica</span><span style="font-size:1cqw;line-height:1.4;color:var(--text-secondary);margin-top:.3cqw">Telas, costos y lotes</span><span style="margin-top:auto;padding-top:1cqw;border-top:1px solid rgba(28,25,23,.08);font-size:.82cqw;font-weight:700;color:var(--text-secondary)">La usan</span><span style="display:flex;flex-wrap:wrap;gap:.4cqw;margin-top:.55cqw;min-height:3.9cqw;align-content:flex-start"><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(184,92,56,.09);color:var(--accent-hover);font-size:.78cqw;font-weight:700;white-space:nowrap">Panel Producción</span></span></div><div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5cqw;animation:fi .6s var(--e) 0.7s both"><span style="font-size:.88cqw;line-height:1.3;font-weight:700;color:var(--accent-hover);text-align:center">Apruebas<br>un lote</span><span class="material-symbols-outlined" style="font-size:1.9cqw;color:var(--accent-color)">arrow_forward</span></div><div style="width:27cqw;flex:none;box-sizing:border-box;border-radius:1.5cqw;padding:1.5cqw 1.6cqw;background:var(--accent-color);border:1px solid var(--accent-color);box-shadow:0 4px 14px rgba(44,44,44,.05);display:flex;flex-direction:column;animation:fu .6s var(--e) 0.5s both"><span style="display:flex;align-items:center;gap:.8cqw"><span class="material-symbols-outlined" style="font-size:1.9cqw;color:#fff">inventory_2</span><span style="font-family:'Sora',sans-serif;font-weight:700;font-size:1.1cqw;color:#fff">Stock</span></span><span style="font-family:'Sora',sans-serif;font-weight:700;font-size:1.45cqw;line-height:1.25;color:#fff;margin-top:1.5cqw">Lo que hay hoy</span><span style="font-size:1cqw;line-height:1.4;color:rgba(255,255,255,.92);margin-top:.3cqw">De cada prenda y cada talla</span><span style="margin-top:auto;padding-top:1cqw;border-top:1px solid rgba(255,255,255,.28);font-size:.82cqw;font-weight:700;color:rgba(255,255,255,.92)">La usan</span><span style="display:flex;flex-wrap:wrap;gap:.4cqw;margin-top:.55cqw;min-height:3.9cqw;align-content:flex-start"><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;font-size:.78cqw;font-weight:700;white-space:nowrap">Platform</span><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;font-size:.78cqw;font-weight:700;white-space:nowrap">AppBAUTO</span><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;font-size:.78cqw;font-weight:700;white-space:nowrap">Agente</span><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;font-size:.78cqw;font-weight:700;white-space:nowrap">QR</span><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;font-size:.78cqw;font-weight:700;white-space:nowrap">Catálogo</span><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(255,255,255,.18);color:#fff;font-size:.78cqw;font-weight:700;white-space:nowrap">Panel Stock</span></span></div><div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.5cqw;animation:fi .6s var(--e) 1.1s both"><span style="font-size:.88cqw;line-height:1.3;font-weight:700;color:var(--accent-hover);text-align:center">Se hace<br>una venta</span><span class="material-symbols-outlined" style="font-size:1.9cqw;color:var(--accent-color)">arrow_forward</span></div><div style="width:22cqw;flex:none;box-sizing:border-box;border-radius:1.5cqw;padding:1.5cqw 1.6cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);box-shadow:0 4px 14px rgba(44,44,44,.05);display:flex;flex-direction:column;animation:fu .6s var(--e) 0.9s both"><span style="display:flex;align-items:center;gap:.8cqw"><span class="material-symbols-outlined" style="font-size:1.9cqw;color:var(--accent-color)">point_of_sale</span><span style="font-family:'Sora',sans-serif;font-weight:700;font-size:1.1cqw;color:var(--accent-hover)">Ventas</span></span><span style="font-family:'Sora',sans-serif;font-weight:700;font-size:1.45cqw;line-height:1.25;color:var(--text-primary);margin-top:1.5cqw">Lo que se vendió</span><span style="font-size:1cqw;line-height:1.4;color:var(--text-secondary);margin-top:.3cqw">A quién, cuánto y por dónde</span><span style="margin-top:auto;padding-top:1cqw;border-top:1px solid rgba(28,25,23,.08);font-size:.82cqw;font-weight:700;color:var(--text-secondary)">La usan</span><span style="display:flex;flex-wrap:wrap;gap:.4cqw;margin-top:.55cqw;min-height:3.9cqw;align-content:flex-start"><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(184,92,56,.09);color:var(--accent-hover);font-size:.78cqw;font-weight:700;white-space:nowrap">Platform</span><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(184,92,56,.09);color:var(--accent-hover);font-size:.78cqw;font-weight:700;white-space:nowrap">AppBAUTO</span><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(184,92,56,.09);color:var(--accent-hover);font-size:.78cqw;font-weight:700;white-space:nowrap">Agente</span><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(184,92,56,.09);color:var(--accent-hover);font-size:.78cqw;font-weight:700;white-space:nowrap">Panel Ventas</span><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(184,92,56,.09);color:var(--accent-hover);font-size:.78cqw;font-weight:700;white-space:nowrap">Centro web</span></span></div></div>
+      <div style="flex:none;display:flex;gap:1.1cqw;margin-top:1.3cqw"><div style="flex:1;box-sizing:border-box;border-radius:1.3cqw;padding:1.35cqw 1.4cqw;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.8);display:flex;align-items:center;gap:1cqw;animation:fu .55s var(--e) 1.4s both"><span class="material-symbols-outlined" style="font-size:1.6cqw;color:var(--accent-color)">shopping_bag</span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-weight:700;font-size:1.08cqw;color:var(--text-primary)">Web</span><span style="display:block;font-size:.92cqw;color:var(--text-secondary);margin:.12cqw 0 .55cqw">Envíos, solicitudes y contenido</span><span style="display:flex;flex-wrap:wrap;gap:.35cqw"><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(184,92,56,.09);color:var(--accent-hover);font-size:.78cqw;font-weight:700;white-space:nowrap">Centro web</span></span></span></div><div style="flex:1;box-sizing:border-box;border-radius:1.3cqw;padding:1.35cqw 1.4cqw;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.8);display:flex;align-items:center;gap:1cqw;animation:fu .55s var(--e) 1.5s both"><span class="material-symbols-outlined" style="font-size:1.6cqw;color:var(--accent-color)">forum</span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-weight:700;font-size:1.08cqw;color:var(--text-primary)">Bot</span><span style="display:block;font-size:.92cqw;color:var(--text-secondary);margin:.12cqw 0 .55cqw">Conversaciones y respuestas</span><span style="display:flex;flex-wrap:wrap;gap:.35cqw"><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(184,92,56,.09);color:var(--accent-hover);font-size:.78cqw;font-weight:700;white-space:nowrap">Agente</span></span></span></div><div style="flex:1;box-sizing:border-box;border-radius:1.3cqw;padding:1.35cqw 1.4cqw;background:rgba(255,255,255,.5);border:1px solid rgba(255,255,255,.8);display:flex;align-items:center;gap:1cqw;animation:fu .55s var(--e) 1.6s both"><span class="material-symbols-outlined" style="font-size:1.6cqw;color:var(--accent-color)">group</span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-weight:700;font-size:1.08cqw;color:var(--text-primary)">Usuarios</span><span style="display:block;font-size:.92cqw;color:var(--text-secondary);margin:.12cqw 0 .55cqw">Quién puede entrar</span><span style="display:flex;flex-wrap:wrap;gap:.35cqw"><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(184,92,56,.09);color:var(--accent-hover);font-size:.78cqw;font-weight:700;white-space:nowrap">HUB</span><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(184,92,56,.09);color:var(--accent-hover);font-size:.78cqw;font-weight:700;white-space:nowrap">Platform</span><span style="padding:.28cqw .75cqw;border-radius:999px;background:rgba(184,92,56,.09);color:var(--accent-hover);font-size:.78cqw;font-weight:700;white-space:nowrap">AppBAUTO</span></span></span></div></div>
+      <div style="flex:none;margin-top:1.5cqw;font-family:'Sora',sans-serif;font-weight:700;font-size:1.6cqw;color:var(--accent-hover);animation:fu .6s var(--e) 2s both">Cada dato se escribe una vez y pasa a la siguiente base.</div>
+    </div>
+  </sc-if>
+
+  <!-- ESCENA · FORMAS DE VENDER: los cuatro canales llegan al mismo stock; a la derecha, lo que pasa solo después de cada venta -->
+  <sc-if value="{{ sVender }}" hint-placeholder-val="{{ false }}">
+    <div style="position:absolute;inset:0;padding:6cqw 6cqw 6.4cqw;box-sizing:border-box;display:flex;flex-direction:column">
+      <div style="flex:none"><div style="font-size:1cqw;letter-spacing:.02em;color:var(--accent-color);font-weight:700;animation:fd .6s var(--e) both">Las formas de vender</div>
+      <div style="font-family:'Sora',sans-serif;font-weight:700;font-size:2.6cqw;color:var(--text-primary);margin-top:.5cqw;animation:fu .7s var(--e) .1s both">Cuatro formas de vender, un solo stock.</div></div>
+      <div style="flex:1;min-height:0;display:flex;margin-top:2.2cqw">
+        <div style="width:31cqw;flex:none;display:flex;flex-direction:column;gap:1.1cqw"><span style="align-self:flex-start;padding:.4cqw 1cqw;border-radius:999px;background:var(--accent-color);color:#fff;font-size:.8cqw;font-weight:700;animation:fi .5s var(--e) 0.2s both">Por dónde se vende</span><div style="flex:1;display:flex;flex-direction:column;gap:.9cqw"><div style="flex:1;display:flex;align-items:center;gap:1cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);border-radius:1.3cqw;padding:0 1.2cqw;box-shadow:0 4px 14px rgba(44,44,44,.05);animation:fu .55s var(--e) 0.25s both"><span style="width:3.4cqw;height:3.4cqw;border-radius:50%;background:rgba(184,92,56,.1);display:flex;align-items:center;justify-content:center;flex:none"><span class="material-symbols-outlined" style="font-size:1.75cqw;color:var(--accent-hover)">timeline</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-weight:700;font-size:1.25cqw;color:var(--text-primary)">En caja</span><span style="display:block;font-size:.95cqw;color:var(--text-secondary);margin-top:.15cqw">En la tienda, desde el computador</span><span style="display:block;font-size:.85cqw;font-weight:700;color:var(--accent-hover);margin-top:.2cqw">Platform</span></span></div><div style="flex:1;display:flex;align-items:center;gap:1cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);border-radius:1.3cqw;padding:0 1.2cqw;box-shadow:0 4px 14px rgba(44,44,44,.05);animation:fu .55s var(--e) 0.35s both"><span style="width:3.4cqw;height:3.4cqw;border-radius:50%;background:rgba(184,92,56,.1);display:flex;align-items:center;justify-content:center;flex:none"><span class="material-symbols-outlined" style="font-size:1.75cqw;color:var(--accent-hover)">smartphone</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-weight:700;font-size:1.25cqw;color:var(--text-primary)">Desde el celular</span><span style="display:block;font-size:.95cqw;color:var(--text-secondary);margin-top:.15cqw">Al lado del cliente, sin ir a la caja</span><span style="display:block;font-size:.85cqw;font-weight:700;color:var(--accent-hover);margin-top:.2cqw">AppBAUTO</span></span></div><div style="flex:1;display:flex;align-items:center;gap:1cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);border-radius:1.3cqw;padding:0 1.2cqw;box-shadow:0 4px 14px rgba(44,44,44,.05);animation:fu .55s var(--e) 0.45s both"><span style="width:3.4cqw;height:3.4cqw;border-radius:50%;background:rgba(184,92,56,.1);display:flex;align-items:center;justify-content:center;flex:none"><span class="material-symbols-outlined" style="font-size:1.75cqw;color:var(--accent-hover)">smart_toy</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-weight:700;font-size:1.25cqw;color:var(--text-primary)">Por WhatsApp</span><span style="display:block;font-size:.95cqw;color:var(--text-secondary);margin-top:.15cqw">El asistente atiende y toma el pedido</span><span style="display:block;font-size:.85cqw;font-weight:700;color:var(--accent-hover);margin-top:.2cqw">Agente</span></span><span style="padding:.25cqw .7cqw;border-radius:999px;border:1px dashed rgba(184,92,56,.45);color:var(--accent-hover);font-size:.72cqw;font-weight:700;white-space:nowrap">Por encender</span></div><div style="flex:1;display:flex;align-items:center;gap:1cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);border-radius:1.3cqw;padding:0 1.2cqw;box-shadow:0 4px 14px rgba(44,44,44,.05);animation:fu .55s var(--e) 0.55s both"><span style="width:3.4cqw;height:3.4cqw;border-radius:50%;background:rgba(184,92,56,.1);display:flex;align-items:center;justify-content:center;flex:none"><span class="material-symbols-outlined" style="font-size:1.75cqw;color:var(--accent-hover)">language</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-weight:700;font-size:1.25cqw;color:var(--text-primary)">En la tienda web</span><span style="display:block;font-size:.95cqw;color:var(--text-secondary);margin-top:.15cqw">El cliente elige y paga por su cuenta</span><span style="display:block;font-size:.85cqw;font-weight:700;color:var(--accent-hover);margin-top:.2cqw">bauto.com.co</span></span><span style="padding:.25cqw .7cqw;border-radius:999px;border:1px dashed rgba(184,92,56,.45);color:var(--accent-hover);font-size:.72cqw;font-weight:700;white-space:nowrap">Por abrir</span></div></div></div>
+        <div style="flex:1;position:relative;margin-top:2.9cqw"><svg viewBox="0 0 130 302" preserveAspectRatio="none" style="position:absolute;inset:0;width:100%;height:100%;overflow:visible"><path d="M0 34.4 C 68 34.4, 52 151, 130 151" pathLength="1" fill="none" stroke="#B85C38" stroke-opacity=".5" stroke-width="1.3" stroke-dasharray="1" style="animation:draw .8s var(--e) 0.6s both"/><path d="M0 112.1 C 68 112.1, 52 151, 130 151" pathLength="1" fill="none" stroke="#B85C38" stroke-opacity=".5" stroke-width="1.3" stroke-dasharray="1" style="animation:draw .8s var(--e) 0.7s both"/><path d="M0 189.9 C 68 189.9, 52 151, 130 151" pathLength="1" fill="none" stroke="#B85C38" stroke-opacity=".5" stroke-width="1.3" stroke-dasharray="1" style="animation:draw .8s var(--e) 0.8s both"/><path d="M0 267.6 C 68 267.6, 52 151, 130 151" pathLength="1" fill="none" stroke="#B85C38" stroke-opacity=".5" stroke-width="1.3" stroke-dasharray="1" style="animation:draw .8s var(--e) 0.9s both"/></svg></div>
+        <div style="width:15cqw;flex:none;margin-top:2.9cqw;display:flex;align-items:center;justify-content:center"><div style="width:15cqw;height:15cqw;border-radius:50%;box-sizing:border-box;background:var(--accent-color);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.35cqw;box-shadow:0 0 0 1.1cqw rgba(184,92,56,.10),0 0 0 2.3cqw rgba(184,92,56,.05);animation:bornIn .7s var(--e) .95s both"><span class="material-symbols-outlined" style="font-size:2.6cqw;color:#fff">inventory_2</span><span style="font-family:'Sora',sans-serif;font-weight:700;font-size:1.7cqw">Stock</span><span style="font-size:.95cqw;opacity:.92">Lo que hay hoy</span></div></div>
+        <div style="width:5cqw;flex:none"></div>
+        <div style="width:24cqw;flex:none;display:flex;flex-direction:column;gap:1.1cqw"><span style="align-self:flex-start;padding:.4cqw 1cqw;border-radius:999px;background:var(--color-perla);color:var(--text-secondary);font-size:.8cqw;font-weight:700;animation:fi .5s var(--e) 1.3s both">Y en todas pasa lo mismo</span><div style="flex:1;display:flex;flex-direction:column"><div style="flex:1;display:flex;align-items:center;gap:1.1cqw;animation:fu .5s var(--e) 1.45s both"><span class="material-symbols-outlined" style="font-size:1.7cqw;color:var(--accent-color)">inventory_2</span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-weight:700;font-size:1.15cqw;color:var(--text-primary)">Baja del stock</span><span style="display:block;font-size:.95cqw;color:var(--text-secondary);margin-top:.15cqw">Se descuenta la talla vendida</span></span></div><div style="flex:1;display:flex;align-items:center;gap:1.1cqw;border-top:1px solid rgba(28,25,23,.07);animation:fu .5s var(--e) 1.60s both"><span class="material-symbols-outlined" style="font-size:1.7cqw;color:var(--accent-color)">point_of_sale</span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-weight:700;font-size:1.15cqw;color:var(--text-primary)">Queda en Ventas</span><span style="display:block;font-size:.95cqw;color:var(--text-secondary);margin-top:.15cqw">Con el cliente, el valor y el canal</span></span></div><div style="flex:1;display:flex;align-items:center;gap:1.1cqw;border-top:1px solid rgba(28,25,23,.07);animation:fu .5s var(--e) 1.75s both"><span class="material-symbols-outlined" style="font-size:1.7cqw;color:var(--accent-color)">storefront</span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-weight:700;font-size:1.15cqw;color:var(--text-primary)">Se actualiza el catálogo</span><span style="display:block;font-size:.95cqw;color:var(--text-secondary);margin-top:.15cqw">Muestra solo lo que queda</span></span></div><div style="flex:1;display:flex;align-items:center;gap:1.1cqw;border-top:1px solid rgba(28,25,23,.07);animation:fu .5s var(--e) 1.90s both"><span class="material-symbols-outlined" style="font-size:1.7cqw;color:var(--accent-color)">notifications</span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-weight:700;font-size:1.15cqw;color:var(--text-primary)">Te llega el aviso</span><span style="display:block;font-size:.95cqw;color:var(--text-secondary);margin-top:.15cqw">A tu Telegram, en el momento</span></span></div></div></div>
+      </div>
+      <div style="flex:none;margin-top:1.5cqw;font-family:'Sora',sans-serif;font-weight:700;font-size:1.6cqw;color:var(--accent-hover);animation:fu .6s var(--e) 2s both">Si se vende en un lado, baja para todos.</div>
+    </div>
+  </sc-if>
+
   <sc-if value="{{ s2 }}" hint-placeholder-val="{{ false }}">
     <div style="position:absolute;inset:0;padding:6cqw 6cqw 7cqw;box-sizing:border-box;display:flex;flex-direction:column">
       <div style="flex:none">
@@ -783,11 +810,15 @@ button{font:inherit;color:inherit;cursor:pointer}
 </x-dc>
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:760},&quot;cielo&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Amanece al abrir, anochece al cerrar&quot;,&quot;Según la hora real&quot;,&quot;Siempre de día&quot;,&quot;Siempre de noche&quot;],&quot;default&quot;:&quot;Amanece al abrir, anochece al cerrar&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Presentación&quot;},&quot;flujoAuto&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Presentación&quot;}}">
 const SC = [
-  {n:'Apertura'}, {n:'El cambio'}, {n:'Los cuatro flujos'},
+  {n:'Apertura'}, {n:'El cambio'}, {n:'Las seis bases'}, {n:'Las formas de vender'}, {n:'Los cuatro flujos'},
   {n:'Venta omnicanal'}, {n:'Auditoría de inventario'}, {n:'Lanzamiento de colección'}, {n:'Pedido web'},
   {n:'Seguridad'}, {n:'Dónde estamos hoy'}, {n:'Cierre'}
 ];
 const FIRST_FLOW_SCENE = 3;
+// Número interno de la escena que va en cada puesto. Las dos nuevas (10 y 11) entran después de «El cambio»
+// y las demás conservan su número, para no tocar nada de lo que ya funciona.
+const ORDEN = [0, 1, 10, 11, 2, 3, 4, 5, 6, 7, 8, 9];
+
 
 // Historia de cada flujo para las escenas 3-6: qué toca Tomás ('tu') y qué hace
 // el sistema solo ('solo'). Los hechos vienen de las notas de FLOWS y de MODULES.
@@ -988,7 +1019,7 @@ class Component extends DCLogic {
    */
   componentDidMount(){
     this.t = setInterval(() => {
-      if (this.state.i === 2 && this.state.auto) this.setState(s => ({flow:(s.flow+1)%4}));
+      if (ORDEN[this.state.i] === 2 && this.state.auto) this.setState(s => ({flow:(s.flow+1)%4}));
     }, 4200);
     this.esc = (ev) => { if (ev.key === 'Escape') this.setState(s => s.open ? {open:null} : {modGrid:false}); };
     window.addEventListener('keydown', this.esc);
@@ -1013,12 +1044,12 @@ class Component extends DCLogic {
   go(n){
     const i = Math.max(0, Math.min(SC.length-1, n));
     const from = this.state.i;
-    this.setState({i, secLvl: i === 7 ? (from > 7 ? 2 : 0) : this.state.secLvl, secShow:false, open:null, hoverRing:null, hoverId:null, modGrid:false});
+    this.setState({i, secLvl: ORDEN[i] === 7 ? (from > i ? 2 : 0) : this.state.secLvl, secShow:false, open:null, hoverRing:null, hoverId:null, modGrid:false});
     if (from === 0 && i !== 0) this.heroStop();
     if (i === 0){ clearTimeout(this.heroT); this.heroT = setTimeout(() => this.heroStart(), 80); }
-    if (i === 7){
+    if (ORDEN[i] === 7){
       clearTimeout(this.secT);
-      this.secT = setTimeout(() => { if (this.state.i === 7) this.setState({secShow:true}); }, 1000);
+      this.secT = setTimeout(() => { if (ORDEN[this.state.i] === 7) this.setState({secShow:true}); }, 1000);
     }
   }
 
@@ -1027,12 +1058,14 @@ class Component extends DCLogic {
    * @BAUTO_REFACTOR 2026-10-14
    * @Modulo: PRESENTACION / animacion
    * @Propósito: Flecha adelante/atrás de la escena 7: recorre los 3 niveles de seguridad antes de cambiar de escena.
+   * @Decisión: 2026-12-25, state.i es el puesto en la presentación; el número interno de la escena sale de ORDEN[state.i]
+   *            (aplica también a go() y a renderVals). Así entran escenas nuevas sin renumerar las que ya funcionan.
    * @Capa: Funcional
    * @Riesgo_Evaluado: Bajo
    */
   adv(d){
     const {i, secLvl} = this.state;
-    if (i === 7){
+    if (ORDEN[i] === 7){
       const t = secLvl + d;
       if (t >= 0 && t <= 2) { this.setState({secLvl:t}); return; }
     }
@@ -1223,11 +1256,13 @@ class Component extends DCLogic {
    *             10 herramientas, paso «Cliente» en los flujos y etiqueta por flujo (story.tag).
    * @Decisión: 2026-12-24, aprobado por el dueño: la tienda web, WhatsApp y los niveles se muestran como «por encender»
    *            porque aún no están activos, y no se publican datos exactos de seguridad (el enlace es público).
+   *            2026-12-25, aprobado por el dueño: dos escenas que complementan, sin rehacer las diez anteriores:
+   *            «Las seis bases» (sBases, 10) y «Las formas de vender» (sVender, 11), entre «El cambio» y «Los flujos».
    * @Capa: Estética
    * @Riesgo_Evaluado: Bajo
    */
   renderVals(){
-    const s = this.state, i = s.i;
+    const s = this.state, i = ORDEN[s.i];
     const secOn = i === 7;
     const flow = FLOWS[s.flow];
     const openM = s.open ? MODULES.find(m => m.id === s.open) : null;
@@ -1255,7 +1290,7 @@ class Component extends DCLogic {
         arrowSt:{fontSize:'.9cqw', color:'var(--text-secondary)', opacity:.45, margin:'0 .45cqw'}
       }));
       return {
-        name:f.name, caps, go:() => this.go(FIRST_FLOW_SCENE + fi),
+        name:f.name, caps, go:() => this.go(ORDEN.indexOf(FIRST_FLOW_SCENE + fi)),
         tuText: 'Tocas '+tuCount+' de '+f.steps.length,
         rowSt:{display:'grid', gridTemplateColumns:'16cqw 1fr 8.5cqw', alignItems:'center', gap:'1.4cqw',
           padding:'1.2cqw 1.6cqw', borderRadius:'1.4cqw', cursor:'pointer', textAlign:'left', border:'1px solid '+(hot ? 'rgba(184,92,56,.35)' : 'transparent'),
@@ -1471,8 +1506,8 @@ class Component extends DCLogic {
         animation:'fu .5s var(--e) both', animationDelay:(0.1+k*0.05)+'s'}}));
 
     const dots = SC.map((x, k) => ({name:x.n, go:() => this.go(k),
-      st:{width: k === i ? '2.2cqw' : '.62cqw', height:'.62cqw', borderRadius:'999px', border:'none', padding:0,
-        background: k === i ? 'var(--accent-color)' : 'rgba(28,25,23,.16)',
+      st:{width: k === s.i ? '2.2cqw' : '.62cqw', height:'.62cqw', borderRadius:'999px', border:'none', padding:0,
+        background: k === s.i ? 'var(--accent-color)' : 'rgba(28,25,23,.16)',
         transition:'all .35s var(--e)'}}));
 
     const cielo = this.props.cielo ?? 'Amanece al abrir, anochece al cerrar';
@@ -1499,7 +1534,7 @@ class Component extends DCLogic {
     const detMock = {pos:mk==='pos', chat:mk==='chat', stocktabs:mk==='stocktabs', panel:mk==='panel', escaneo:mk==='escaneo', catalogo:mk==='catalogo', produccion:mk==='produccion', qr:mk==='qr', hub:mk==='hub', centro:mk==='centro'};
     const detMockSt = {position:'absolute', left:'50%', top:'50%', width:'12.6cqw', height:'8.6cqw', marginLeft:'-6.3cqw', marginTop:'-4.3cqw', transform:'scale(2)', transformOrigin:'center'};
     const detFlows = openM ? FLOW_STORY.map((f, fi) => ({f, fi})).filter(x => x.f.steps.some(st => st.ids.indexOf(openM.id) >= 0))
-      .map(x => ({name:'Flujo '+(x.fi+1)+' · '+x.f.name, go:() => this.go(FIRST_FLOW_SCENE + x.fi)})) : [];
+      .map(x => ({name:'Flujo '+(x.fi+1)+' · '+x.f.name, go:() => this.go(ORDEN.indexOf(FIRST_FLOW_SCENE + x.fi))})) : [];
 
     const crit = openM ? [
       {k:'Quién y dónde', v:openM.donde}, {k:'Interoperabilidad', v:openM.inter},
@@ -1508,7 +1543,7 @@ class Component extends DCLogic {
     ] : [];
 
     return {
-      s0:i===0, s1:i===1, s2:i===2, s7:i===7, sHoy:i===8, s8:i===9, secOn, storyOn, modGridOn:!!s.modGrid, modBtnOn: i>=2 && i<=8 && !s.modGrid,
+      s0:i===0, s1:i===1, s2:i===2, s7:i===7, sHoy:i===8, sBases:i===10, sVender:i===11, s8:i===9, secOn, storyOn, modGridOn:!!s.modGrid, modBtnOn: i>=2 && i!==9 && !s.modGrid,
       chromeLogoOn: i!==0 && i!==9,
       orbStyle:orb(false),
       excelCols, excelRows, excelTabs, centerSt, centerDbs:solar1.centerDbs, orbitRings:solar1.orbitRings,
