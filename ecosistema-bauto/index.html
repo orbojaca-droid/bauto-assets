@@ -61,7 +61,7 @@ button{font:inherit;color:inherit;cursor:pointer}
 <div style="min-height:100vh;display:flex;align-items:center;justify-content:center;padding:2.2vmin;box-sizing:border-box;background:radial-gradient(120% 120% at 50% 0%,#F7F3EC 0%,#E7E1D7 100%);font-family:'Plus Jakarta Sans',sans-serif">
 <div style="width:100%;max-width:1520px">
 
-<div tabIndex="0" onKeyDown="{{ onKey }}" style="position:relative;width:100%;aspect-ratio:16/9;container-type:size;border-radius:28px;overflow:hidden;background:linear-gradient(172deg,var(--bg-color) 0%,var(--bg-warm) 100%);box-shadow:0 26px 70px rgba(44,44,44,.22);outline:none">
+<div tabIndex="0" style="position:relative;width:100%;aspect-ratio:16/9;container-type:size;border-radius:28px;overflow:hidden;background:linear-gradient(172deg,var(--bg-color) 0%,var(--bg-warm) 100%);box-shadow:0 26px 70px rgba(44,44,44,.22);outline:none">
 
   <div style="position:absolute;inset:0;background:radial-gradient(85% 65% at 50% -12%,#FFFFFF 0%,rgba(255,255,255,0) 62%)"></div>
 
@@ -173,19 +173,19 @@ button{font:inherit;color:inherit;cursor:pointer}
       </div>
     </div>
 
-    <div style="position:absolute;left:6cqw;bottom:3.2cqw;display:flex;align-items:baseline;gap:.6cqw;animation:fu .6s var(--e) 1.5s both">
+    <div style="position:absolute;left:6cqw;bottom:4.6cqw;display:flex;align-items:baseline;gap:.6cqw;animation:fu .6s var(--e) 1.5s both">
       <span style="font-family:'Sora',sans-serif;font-size:1.7cqw;font-weight:700;color:var(--text-secondary)">1</span>
       <span style="font-size:.85cqw;font-weight:700;color:var(--text-secondary);letter-spacing:.04em">archivo</span>
       <span style="font-size:.85cqw;color:rgba(28,25,23,.3);margin:0 .2cqw">·</span>
       <span style="font-family:'Sora',sans-serif;font-size:1.7cqw;font-weight:700;color:var(--text-secondary)">4</span>
       <span style="font-size:.85cqw;font-weight:700;color:var(--text-secondary);letter-spacing:.04em">pestañas</span>
     </div>
-    <div style="position:absolute;left:52%;bottom:3.2cqw;display:flex;align-items:baseline;gap:.6cqw;animation:fu .6s var(--e) 1.7s both">
-      <span style="font-family:'Sora',sans-serif;font-size:1.7cqw;font-weight:700;color:var(--accent-color)">3</span>
+    <div style="position:absolute;left:52%;bottom:4.6cqw;display:flex;align-items:baseline;gap:.6cqw;animation:fu .6s var(--e) 1.7s both">
+      <span style="font-family:'Sora',sans-serif;font-size:1.7cqw;font-weight:700;color:var(--accent-color)">6</span>
       <span style="font-size:.85cqw;font-weight:700;color:var(--accent-hover);letter-spacing:.04em">bases</span>
       <span style="font-size:.85cqw;color:rgba(184,92,56,.4);margin:0 .2cqw">·</span>
-      <span style="font-family:'Sora',sans-serif;font-size:1.7cqw;font-weight:700;color:var(--accent-color)">9</span>
-      <span style="font-size:.85cqw;font-weight:700;color:var(--accent-hover);letter-spacing:.04em">piezas, cada una con un solo trabajo</span>
+      <span style="font-family:'Sora',sans-serif;font-size:1.7cqw;font-weight:700;color:var(--accent-color)">10</span>
+      <span style="font-size:.85cqw;font-weight:700;color:var(--accent-hover);letter-spacing:.04em">herramientas</span>
     </div>
   </sc-if>
 
@@ -218,6 +218,7 @@ button{font:inherit;color:inherit;cursor:pointer}
       <div style="flex:none;display:flex;align-items:center;gap:1.6cqw;font-size:.8cqw;font-weight:700;color:var(--text-secondary);animation:fi .6s var(--e) .7s both">
         <span style="display:inline-flex;align-items:center;gap:.45cqw"><span style="width:.9cqw;height:.9cqw;border-radius:.3cqw;background:var(--accent-color)"></span>Lo tocas tú</span>
         <span style="display:inline-flex;align-items:center;gap:.45cqw"><span style="width:.9cqw;height:.9cqw;border-radius:.3cqw;border:1px dashed rgba(184,92,56,.5);background:rgba(28,25,23,.03)"></span>Lo hace el sistema solo</span>
+        <span style="display:inline-flex;align-items:center;gap:.45cqw"><span style="width:.9cqw;height:.9cqw;border-radius:.3cqw;border:1px solid rgba(184,92,56,.55);background:#fff;box-sizing:border-box"></span>Lo hace el cliente</span>
         <span style="margin-left:auto;font-weight:600">Toca un flujo para verlo paso a paso</span>
       </div>
     </div>
@@ -228,7 +229,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     <div style="position:absolute;inset:0;padding:6cqw 6cqw 7cqw;box-sizing:border-box;display:flex;flex-direction:column">
       <div style="flex:none">
         <div style="font-size:1cqw;letter-spacing:.02em;color:var(--accent-color);font-weight:700;animation:fd .6s var(--e) both">{{ story.eyebrow }} · {{ story.name }}</div>
-        <div style="font-family:'Sora',sans-serif;font-weight:700;font-size:2.6cqw;color:var(--text-primary);margin-top:.5cqw;animation:fu .7s var(--e) .1s both">{{ story.title }}</div>
+        <div style="font-family:'Sora',sans-serif;font-weight:700;font-size:2.6cqw;color:var(--text-primary);margin-top:.5cqw;animation:fu .7s var(--e) .1s both;display:flex;align-items:center;justify-content:space-between;gap:2cqw"><span>{{ story.title }}</span><sc-if value="{{ story.hasTag }}"><span style="padding:.4cqw 1cqw;border-radius:999px;background:var(--color-perla);border:1px solid rgba(184,92,56,.28);color:var(--accent-hover);font-size:.8cqw;font-weight:700;white-space:nowrap;font-family:'Plus Jakarta Sans',sans-serif">{{ story.tag }}</span></sc-if></div>
       </div>
       <div style="flex:1;min-height:0;display:flex;align-items:center;justify-content:center">
         <div style="display:flex;align-items:flex-start;justify-content:center">
@@ -236,6 +237,16 @@ button{font:inherit;color:inherit;cursor:pointer}
             <div style="{{ sp.cardSt }}">
               <div style="{{ sp.frameSt }}">
                <div style="{{ sp.mockSt }}">
+<sc-if value="{{ sp.mockTienda }}"><div style="position:absolute;inset:0;box-sizing:border-box;background:var(--bg-warm);padding:.7cqw .8cqw;display:flex;flex-direction:column;gap:.45cqw">
+<div style="display:flex;align-items:center"><span style="display:block;width:1.6cqw;height:.4cqw;border-radius:.2cqw;background:rgba(28,25,23,.3)"></span><span style="margin-left:auto;display:flex"><span class="material-symbols-outlined" style="font-size:.9cqw;color:var(--accent-color)">shopping_bag</span></span></div>
+<div style="flex:1;display:flex;gap:.6cqw;background:#fff;border:1px solid rgba(28,25,23,.12);border-radius:.6cqw;padding:.45cqw;box-sizing:border-box">
+<div style="flex:1.1;border-radius:.4cqw;background:linear-gradient(170deg,rgba(184,92,56,.16),rgba(184,92,56,.34));display:flex;align-items:center;justify-content:center"><span class="material-symbols-outlined" style="font-size:2.3cqw;color:rgba(255,255,255,.95)">apparel</span></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:.35cqw;justify-content:center"><span style="display:block;width:90%;height:.45cqw;border-radius:.2cqw;background:rgba(28,25,23,.3)"></span><span style="display:block;width:55%;height:.38cqw;border-radius:.2cqw;background:rgba(28,25,23,.12)"></span>
+<div style="display:flex;gap:.2cqw;margin-top:.1cqw"><span style="width:.8cqw;height:.8cqw;border-radius:.2cqw;border:1px solid rgba(28,25,23,.18)"></span><span style="width:.8cqw;height:.8cqw;border-radius:.2cqw;background:var(--text-primary)"></span><span style="width:.8cqw;height:.8cqw;border-radius:.2cqw;border:1px solid rgba(28,25,23,.18)"></span></div>
+<div style="height:1cqw;border-radius:999px;background:var(--accent-color);display:flex;align-items:center;justify-content:center;margin-top:.2cqw"><span style="display:block;width:1.8cqw;height:.26cqw;border-radius:.2cqw;background:rgba(255,255,255,.9)"></span></div></div></div></div></sc-if><sc-if value="{{ sp.mockDespacho }}"><div style="position:absolute;inset:0;box-sizing:border-box;background:var(--bg-warm);padding:.7cqw .8cqw;display:flex;gap:.55cqw">
+<div style="width:2.2cqw;background:#fff;border:1px solid rgba(28,25,23,.12);border-radius:.5cqw;padding:.45cqw .35cqw;box-sizing:border-box;display:flex;flex-direction:column;gap:.35cqw"><span style="height:.7cqw;border-radius:.22cqw;background:var(--accent-color)"></span><span style="display:block;width:80%;height:.3cqw;border-radius:.2cqw;background:rgba(28,25,23,.12)"></span><span style="display:block;width:90%;height:.3cqw;border-radius:.2cqw;background:rgba(28,25,23,.12)"></span><span style="display:block;width:65%;height:.3cqw;border-radius:.2cqw;background:rgba(28,25,23,.12)"></span><span style="display:block;width:85%;height:.3cqw;border-radius:.2cqw;background:rgba(28,25,23,.12)"></span></div>
+<div style="flex:1;display:flex;flex-direction:column;gap:.35cqw;justify-content:center"><div style="background:#fff;border:1px solid rgba(28,25,23,.12);border-radius:.45cqw;padding:.35cqw .5cqw;display:flex;align-items:center;gap:.4cqw;box-sizing:border-box"><span style="width:.95cqw;height:.95cqw;border-radius:.25cqw;background:rgba(184,92,56,.22)"></span><span style="display:flex;flex-direction:column;gap:.18cqw;flex:1"><span style="display:block;width:75%;height:.32cqw;border-radius:.2cqw;background:rgba(28,25,23,.22)"></span><span style="display:block;width:35%;height:.26cqw;border-radius:.2cqw;background:rgba(28,25,23,.12)"></span></span><span style="height:.8cqw;width:2.1cqw;border-radius:999px;background:var(--accent-color);display:flex;align-items:center;justify-content:center"><span class="material-symbols-outlined" style="font-size:.6cqw;color:#fff">local_shipping</span></span></div><div style="background:#fff;border:1px solid rgba(28,25,23,.12);border-radius:.45cqw;padding:.35cqw .5cqw;display:flex;align-items:center;gap:.4cqw;box-sizing:border-box"><span style="width:.95cqw;height:.95cqw;border-radius:.25cqw;background:rgba(184,92,56,.22)"></span><span style="display:flex;flex-direction:column;gap:.18cqw;flex:1"><span style="display:block;width:60%;height:.32cqw;border-radius:.2cqw;background:rgba(28,25,23,.22)"></span><span style="display:block;width:35%;height:.26cqw;border-radius:.2cqw;background:rgba(28,25,23,.12)"></span></span><span style="height:.8cqw;width:2.1cqw;border-radius:999px;background:rgba(184,92,56,.18);display:flex;align-items:center;justify-content:center"><span class="material-symbols-outlined" style="font-size:.6cqw;color:var(--accent-hover)">local_shipping</span></span></div><div style="background:#fff;border:1px solid rgba(28,25,23,.12);border-radius:.45cqw;padding:.35cqw .5cqw;display:flex;align-items:center;gap:.4cqw;box-sizing:border-box"><span style="width:.95cqw;height:.95cqw;border-radius:.25cqw;background:rgba(184,92,56,.22)"></span><span style="display:flex;flex-direction:column;gap:.18cqw;flex:1"><span style="display:block;width:68%;height:.32cqw;border-radius:.2cqw;background:rgba(28,25,23,.22)"></span><span style="display:block;width:35%;height:.26cqw;border-radius:.2cqw;background:rgba(28,25,23,.12)"></span></span><span style="height:.8cqw;width:2.1cqw;border-radius:999px;background:rgba(184,92,56,.18);display:flex;align-items:center;justify-content:center"><span class="material-symbols-outlined" style="font-size:.6cqw;color:var(--accent-hover)">local_shipping</span></span></div></div></div></sc-if><sc-if value="{{ sp.mockRastreo }}"><div style="position:absolute;inset:0;box-sizing:border-box;background:var(--bg-warm);display:flex;align-items:center;justify-content:center"><div style="background:#fff;border:1px solid rgba(28,25,23,.12);border-radius:.7cqw;padding:1cqw .7cqw .8cqw;box-shadow:0 4px 10px rgba(44,44,44,.06);position:relative"><div style="position:absolute;left:2.3cqw;right:2.3cqw;top:1.85cqw;height:0;border-top:1.5px dashed rgba(184,92,56,.4)"></div><div style="position:relative;display:flex"><div style="display:flex;flex-direction:column;align-items:center;gap:.3cqw;width:3.2cqw"><span style="width:1.7cqw;height:1.7cqw;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--accent-color);border:1px solid var(--accent-color);box-sizing:border-box"><span class="material-symbols-outlined" style="font-size:1cqw;color:#fff">package_2</span></span><span style="font-size:.52cqw;font-weight:700;color:var(--text-modal);white-space:nowrap">Despachado</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:.3cqw;width:3.2cqw"><span style="width:1.7cqw;height:1.7cqw;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--accent-color);border:1px solid var(--accent-color);box-sizing:border-box"><span class="material-symbols-outlined" style="font-size:1cqw;color:#fff">local_shipping</span></span><span style="font-size:.52cqw;font-weight:700;color:var(--text-modal);white-space:nowrap">En camino</span></div><div style="display:flex;flex-direction:column;align-items:center;gap:.3cqw;width:3.2cqw"><span style="width:1.7cqw;height:1.7cqw;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid rgba(184,92,56,.4);box-sizing:border-box"><span class="material-symbols-outlined" style="font-size:1cqw;color:var(--accent-hover)">home</span></span><span style="font-size:.52cqw;font-weight:700;color:var(--text-modal);white-space:nowrap">Entregado</span></div></div></div></div></sc-if><sc-if value="{{ sp.mockIngreso }}"><div style="position:absolute;inset:0;box-sizing:border-box;background:var(--bg-warm);padding:.7cqw .9cqw;display:flex;gap:.6cqw;align-items:center"><div style="display:flex;flex-direction:column;gap:.3cqw"><span style="width:1.5cqw;height:1.05cqw;border-radius:.35cqw;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid rgba(28,25,23,.1)"><span class="material-symbols-outlined" style="font-size:.72cqw;color:var(--text-secondary)">monitor_heart</span></span><span style="width:1.5cqw;height:1.05cqw;border-radius:.35cqw;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid rgba(28,25,23,.1)"><span class="material-symbols-outlined" style="font-size:.72cqw;color:var(--text-secondary)">new_releases</span></span><span style="width:1.5cqw;height:1.05cqw;border-radius:.35cqw;display:flex;align-items:center;justify-content:center;background:var(--accent-color);border:1px solid rgba(28,25,23,.1)"><span class="material-symbols-outlined" style="font-size:.72cqw;color:#fff">add_box</span></span><span style="width:1.5cqw;height:1.05cqw;border-radius:.35cqw;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid rgba(28,25,23,.1)"><span class="material-symbols-outlined" style="font-size:.72cqw;color:var(--text-secondary)">swap_horiz</span></span><span style="width:1.5cqw;height:1.05cqw;border-radius:.35cqw;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid rgba(28,25,23,.1)"><span class="material-symbols-outlined" style="font-size:.72cqw;color:var(--text-secondary)">insights</span></span></div>
+<div style="flex:1;background:#fff;border:1px solid rgba(28,25,23,.12);border-radius:.6cqw;padding:.6cqw;box-sizing:border-box;display:flex;flex-direction:column;gap:.4cqw"><span style="display:block;width:70%;height:.42cqw;border-radius:.2cqw;background:rgba(28,25,23,.28)"></span><div style="display:flex;gap:.25cqw"><span style="flex:1;height:1.15cqw;border-radius:.25cqw;background:rgba(184,92,56,.16)"></span><span style="flex:1;height:1.15cqw;border-radius:.25cqw;background:rgba(184,92,56,.3)"></span><span style="flex:1;height:1.15cqw;border-radius:.25cqw;background:rgba(184,92,56,.22)"></span><span style="flex:1;height:1.15cqw;border-radius:.25cqw;background:rgba(184,92,56,.14)"></span></div><span style="display:block;width:45%;height:.3cqw;border-radius:.2cqw;background:rgba(28,25,23,.12)"></span><div style="align-self:flex-end;height:1cqw;width:3.2cqw;border-radius:999px;background:var(--accent-color);display:flex;align-items:center;justify-content:center"><span class="material-symbols-outlined" style="font-size:.8cqw;color:#fff">check</span></div></div></div></sc-if>
                 <sc-if value="{{ sp.mockVenta }}">
                   <div style="position:absolute;inset:0;display:flex;gap:.5cqw;padding:.7cqw;box-sizing:border-box;align-items:flex-end;justify-content:center;background:var(--bg-warm)">
                     <div style="width:3cqw;height:5.6cqw;border-radius:.7cqw;background:#fff;border:1px solid rgba(28,25,23,.12);padding:.5cqw .4cqw;box-sizing:border-box;display:flex;flex-direction:column;gap:.3cqw;justify-content:flex-end">
@@ -358,7 +369,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     <div style="position:absolute;inset:0;padding:6cqw 6cqw 7cqw;box-sizing:border-box;display:flex;flex-direction:column">
       <div style="flex:none">
         <div style="font-size:1cqw;letter-spacing:.02em;color:var(--accent-color);font-weight:700;animation:fd .6s var(--e) both">La protección</div>
-        <div style="font-family:'Sora',sans-serif;font-weight:700;font-size:2.6cqw;line-height:1.15;color:var(--text-primary);margin-top:.5cqw;animation:fu .7s var(--e) .1s both">Tres niveles. Cada uno, con sus llaves.</div>
+        <div style="font-family:'Sora',sans-serif;font-weight:700;font-size:2.6cqw;line-height:1.15;color:var(--text-primary);margin-top:.5cqw;animation:fu .7s var(--e) .1s both;display:flex;align-items:center;justify-content:space-between;gap:2cqw"><span>Tres niveles. Cada uno, con sus llaves.</span><span style="padding:.4cqw 1cqw;border-radius:999px;background:var(--color-perla);border:1px solid rgba(184,92,56,.28);color:var(--accent-hover);font-size:.8cqw;font-weight:700;white-space:nowrap;font-family:'Plus Jakarta Sans',sans-serif">Listos, por activar</span></div>
       </div>
 
       <div style="flex:1;min-height:0;display:flex;flex-direction:column;gap:1cqw;margin-top:1.6cqw">
@@ -429,10 +440,10 @@ button{font:inherit;color:inherit;cursor:pointer}
       <div style="position:absolute;left:6cqw;top:5cqw;right:6cqw;display:flex;align-items:flex-start;justify-content:space-between;gap:2cqw;z-index:3">
         <div>
           <div style="font-size:1cqw;letter-spacing:.02em;color:var(--accent-color);font-weight:700;animation:fd .5s var(--e) both">Las herramientas</div>
-          <div style="font-family:'Sora',sans-serif;font-weight:700;font-size:2.4cqw;color:var(--text-primary);margin-top:.4cqw;animation:fu .6s var(--e) .08s both">Nueve piezas, cada una hace un solo trabajo</div>
+          <div style="font-family:'Sora',sans-serif;font-weight:700;font-size:2.4cqw;color:var(--text-primary);margin-top:.4cqw;animation:fu .6s var(--e) .08s both">Diez herramientas, cada una hace un solo trabajo</div>
         </div>
         <div style="display:flex;align-items:center;gap:1cqw">
-          <span style="font-size:.85cqw;color:var(--text-secondary);font-weight:600">Toca una pieza para abrirla · Esc cierra</span>
+          <span style="font-size:.85cqw;color:var(--text-secondary);font-weight:600">Toca una para abrirla · Esc cierra</span>
           <button onClick="{{ closeModGrid }}" style="width:2.6cqw;height:2.6cqw;border-radius:50%;border:1px solid var(--circle-border);background:rgba(255,255,255,.7);display:flex;align-items:center;justify-content:center;font-size:1.2cqw;color:var(--text-secondary);flex:none">✕</button>
         </div>
       </div>
@@ -471,7 +482,7 @@ button{font:inherit;color:inherit;cursor:pointer}
       </div>
 
       <div style="position:absolute;left:6cqw;bottom:3cqw;display:flex;gap:1.6cqw;font-size:.8cqw;font-weight:700;color:var(--text-secondary);animation:fi .6s var(--e) 1.2s both">
-        <span>Centro · las 3 bases de datos</span><span>Anillo 1 · paneles</span><span>Anillo 2 · puntuales</span><span>Anillo 3 · canales y caja</span><span>Anillo 4 · control</span>
+        <span>Centro · las 6 bases de datos</span><span>Anillo 1 · paneles</span><span>Anillo 2 · puntuales</span><span>Anillo 3 · canales y caja</span><span>Anillo 4 · control</span>
       </div>
     </div>
   </sc-if>
@@ -520,6 +531,9 @@ button{font:inherit;color:inherit;cursor:pointer}
         <div style="font-size:.72cqw;letter-spacing:.14em;text-transform:uppercase;color:var(--text-secondary);font-weight:800">Así se ve</div>
         <div style="flex:1;min-height:15cqw;border-radius:1.4cqw;background:var(--bg-warm);border:1px solid rgba(28,25,23,.1);position:relative;overflow:hidden;animation:slideL .55s var(--e) .2s both">
           <div style="{{ detMockSt }}">
+<sc-if value="{{ detMock.centro }}"><div style="position:absolute;inset:0;padding:.6cqw .7cqw;box-sizing:border-box;display:flex;gap:.45cqw">
+<div style="width:4.3cqw;flex:none;background:#fff;border:1px solid rgba(28,25,23,.12);border-radius:.5cqw;padding:.35cqw;box-sizing:border-box;display:flex;flex-direction:column;gap:.1cqw"><span style="font-size:.36cqw;font-weight:700;color:var(--text-secondary);letter-spacing:.04em;margin-top:.12cqw">Pedidos</span><span style="font-size:.4cqw;font-weight:700;border-radius:.25cqw;padding:.16cqw .3cqw;white-space:nowrap;background:var(--accent-color);color:#fff">Por despachar</span><span style="font-size:.4cqw;font-weight:700;border-radius:.25cqw;padding:.16cqw .3cqw;white-space:nowrap;color:var(--text-modal)">En camino</span><span style="font-size:.36cqw;font-weight:700;color:var(--text-secondary);letter-spacing:.04em;margin-top:.12cqw">Atención</span><span style="font-size:.4cqw;font-weight:700;border-radius:.25cqw;padding:.16cqw .3cqw;white-space:nowrap;color:var(--text-modal)">Solicitudes</span><span style="font-size:.36cqw;font-weight:700;color:var(--text-secondary);letter-spacing:.04em;margin-top:.12cqw">Contenido</span><span style="font-size:.4cqw;font-weight:700;border-radius:.25cqw;padding:.16cqw .3cqw;white-space:nowrap;color:var(--text-modal)">Journal</span></div>
+<div style="flex:1;background:#fff;border:1px solid rgba(28,25,23,.12);border-radius:.5cqw;padding:.5cqw;box-sizing:border-box;display:flex;flex-direction:column;gap:.35cqw"><span style="font-family:'Sora',sans-serif;font-size:.6cqw;font-weight:700;color:var(--text-primary)">Por despachar</span><div style="border:1px solid rgba(28,25,23,.1);border-radius:.35cqw;padding:.22cqw .4cqw;display:flex;align-items:center;gap:.35cqw"><span style="width:.9cqw;height:.9cqw;border-radius:.2cqw;background:rgba(184,92,56,.22)"></span><span style="flex:1;display:flex;flex-direction:column;gap:.16cqw"><span style="display:block;width:70%;height:.28cqw;border-radius:.2cqw;background:rgba(28,25,23,.22)"></span><span style="display:block;width:34%;height:.22cqw;border-radius:.2cqw;background:rgba(28,25,23,.12)"></span></span><span style="height:.75cqw;width:1.7cqw;border-radius:999px;background:var(--accent-color);display:flex;align-items:center;justify-content:center"><span class="material-symbols-outlined" style="font-size:.52cqw;color:#fff">local_shipping</span></span></div><div style="border:1px solid rgba(28,25,23,.1);border-radius:.35cqw;padding:.22cqw .4cqw;display:flex;align-items:center;gap:.35cqw"><span style="width:.9cqw;height:.9cqw;border-radius:.2cqw;background:rgba(184,92,56,.22)"></span><span style="flex:1;display:flex;flex-direction:column;gap:.16cqw"><span style="display:block;width:55%;height:.28cqw;border-radius:.2cqw;background:rgba(28,25,23,.22)"></span><span style="display:block;width:34%;height:.22cqw;border-radius:.2cqw;background:rgba(28,25,23,.12)"></span></span><span style="height:.75cqw;width:1.7cqw;border-radius:999px;background:rgba(184,92,56,.18);display:flex;align-items:center;justify-content:center"><span class="material-symbols-outlined" style="font-size:.52cqw;color:var(--accent-hover)">local_shipping</span></span></div><div style="border:1px solid rgba(28,25,23,.1);border-radius:.35cqw;padding:.22cqw .4cqw;display:flex;align-items:center;gap:.35cqw"><span style="width:.9cqw;height:.9cqw;border-radius:.2cqw;background:rgba(184,92,56,.22)"></span><span style="flex:1;display:flex;flex-direction:column;gap:.16cqw"><span style="display:block;width:64%;height:.28cqw;border-radius:.2cqw;background:rgba(28,25,23,.22)"></span><span style="display:block;width:34%;height:.22cqw;border-radius:.2cqw;background:rgba(28,25,23,.12)"></span></span><span style="height:.75cqw;width:1.7cqw;border-radius:999px;background:rgba(184,92,56,.18);display:flex;align-items:center;justify-content:center"><span class="material-symbols-outlined" style="font-size:.52cqw;color:var(--accent-hover)">local_shipping</span></span></div></div></div></sc-if>
             <sc-if value="{{ detMock.pos }}">
               <div style="position:absolute;inset:0;padding:.7cqw .8cqw;box-sizing:border-box;display:flex;flex-direction:column;gap:.4cqw">
                 <div style="border-radius:.4cqw .4cqw 0 0;background:#fff;border:1px solid rgba(28,25,23,.1);border-bottom:none;display:grid;grid-template-columns:.5fr .8fr 1.6fr .8fr .9fr .5fr;gap:.2cqw;padding:.3cqw .4cqw;font-size:.5cqw;font-weight:700;color:var(--text-secondary)">
@@ -577,13 +591,9 @@ button{font:inherit;color:inherit;cursor:pointer}
               </div>
             </sc-if>
             <sc-if value="{{ detMock.panel }}">
-              <div style="position:absolute;inset:0;padding:.7cqw .8cqw;box-sizing:border-box;display:flex;flex-direction:column;gap:.4cqw">
-                <div style="display:flex;gap:.3cqw">
-                  <span style="padding:.18cqw .5cqw;border-radius:999px;background:var(--accent-color);display:flex;align-items:center;gap:.15cqw"><span class="material-symbols-outlined" style="font-size:.55cqw;color:#fff">trending_up</span><span style="height:.24cqw;width:1.2cqw;border-radius:.15cqw;background:rgba(255,255,255,.85)"></span></span>
-                  <span style="padding:.18cqw .5cqw;border-radius:999px;background:var(--color-perla);display:flex;align-items:center;gap:.15cqw"><span class="material-symbols-outlined" style="font-size:.55cqw;color:var(--text-secondary)">inventory_2</span><span style="height:.24cqw;width:1cqw;border-radius:.15cqw;background:rgba(28,25,23,.15)"></span></span>
-                </div>
-                <div style="display:flex;gap:.35cqw">
-                  <div style="flex:1;height:1.5cqw;border-radius:.4cqw;background:var(--accent-color);padding:.25cqw .4cqw;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:.15cqw"><span style="font-size:.36cqw;color:rgba(255,255,255,.8);font-weight:700">INGRESOS HOY</span><span style="height:.34cqw;width:65%;border-radius:.15cqw;background:#fff"></span></div>
+<div style="position:absolute;inset:0;padding:.7cqw .8cqw;box-sizing:border-box;display:flex;flex-direction:column;gap:.4cqw"><div style="display:flex;gap:.3cqw"><span style="width:1.3cqw;height:1.1cqw;border-radius:.35cqw;background:var(--accent-color);border:1px solid var(--accent-color);display:flex;align-items:center;justify-content:center;box-sizing:border-box"><span class="material-symbols-outlined" style="font-size:.68cqw;color:#fff">trending_up</span></span><span style="width:1.3cqw;height:1.1cqw;border-radius:.35cqw;background:#fff;border:1px solid rgba(28,25,23,.1);display:flex;align-items:center;justify-content:center;box-sizing:border-box"><span class="material-symbols-outlined" style="font-size:.68cqw;color:var(--text-secondary)">local_shipping</span></span><span style="width:1.3cqw;height:1.1cqw;border-radius:.35cqw;background:#fff;border:1px solid rgba(28,25,23,.1);display:flex;align-items:center;justify-content:center;box-sizing:border-box"><span class="material-symbols-outlined" style="font-size:.68cqw;color:var(--text-secondary)">assignment</span></span><span style="width:1.3cqw;height:1.1cqw;border-radius:.35cqw;background:#fff;border:1px solid rgba(28,25,23,.1);display:flex;align-items:center;justify-content:center;box-sizing:border-box"><span class="material-symbols-outlined" style="font-size:.68cqw;color:var(--text-secondary)">donut_small</span></span><span style="width:1.3cqw;height:1.1cqw;border-radius:.35cqw;background:#fff;border:1px solid rgba(28,25,23,.1);display:flex;align-items:center;justify-content:center;box-sizing:border-box"><span class="material-symbols-outlined" style="font-size:.68cqw;color:var(--text-secondary)">bar_chart</span></span><span style="width:1.3cqw;height:1.1cqw;border-radius:.35cqw;background:#fff;border:1px solid rgba(28,25,23,.1);display:flex;align-items:center;justify-content:center;box-sizing:border-box"><span class="material-symbols-outlined" style="font-size:.68cqw;color:var(--text-secondary)">receipt_long</span></span></div>
+<div style="display:flex;gap:.35cqw">
+                  <div style="flex:1;height:1.5cqw;border-radius:.4cqw;background:var(--accent-color);padding:.25cqw .4cqw;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:.15cqw"><span style="font-size:.34cqw;white-space:nowrap;color:rgba(255,255,255,.8);font-weight:700">INGRESOS HOY</span><span style="height:.34cqw;width:65%;border-radius:.15cqw;background:#fff"></span></div>
                   <div style="flex:1;height:1.5cqw;border-radius:.4cqw;background:#fff;border:1px solid rgba(28,25,23,.1);padding:.25cqw .4cqw;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:.15cqw"><span style="font-size:.36cqw;color:var(--text-secondary);font-weight:700">VENTA MES</span><span style="height:.34cqw;width:60%;border-radius:.15cqw;background:rgba(28,25,23,.14)"></span></div>
                   <div style="flex:1;height:1.5cqw;border-radius:.4cqw;background:#fff;border:1px solid rgba(28,25,23,.1);padding:.25cqw .4cqw;box-sizing:border-box;display:flex;flex-direction:column;justify-content:center;gap:.15cqw"><span style="font-size:.36cqw;color:var(--text-secondary);font-weight:700">CRECIMIENTO</span><span style="height:.34cqw;width:45%;border-radius:.15cqw;background:var(--success-color);opacity:.7"></span></div>
                 </div>
@@ -600,8 +610,8 @@ button{font:inherit;color:inherit;cursor:pointer}
               <div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:.55cqw">
                 <div style="width:5.6cqw;height:8cqw;border-radius:.7cqw;background:#fff;border:1px solid rgba(28,25,23,.12);box-shadow:0 6px 16px rgba(44,44,44,.1);padding:.5cqw .45cqw;box-sizing:border-box;display:flex;flex-direction:column;gap:.4cqw">
                   <div style="display:flex;gap:.3cqw">
-                    <span style="flex:1;height:1cqw;border-radius:.3cqw;background:var(--color-perla);border:1px solid rgba(28,25,23,.1);display:flex;flex-direction:column;align-items:center;justify-content:center"><span style="font-size:.4cqw;color:var(--text-secondary);font-weight:700">UBICACIÓN</span></span>
-                    <span style="flex:1;height:1cqw;border-radius:.3cqw;background:var(--color-perla);border:1px solid rgba(28,25,23,.1);display:flex;flex-direction:column;align-items:center;justify-content:center"><span style="font-size:.4cqw;color:var(--text-secondary);font-weight:700">TIPOLOGÍA</span></span>
+                    <span style="flex:1;height:1cqw;border-radius:.3cqw;background:var(--color-perla);border:1px solid rgba(28,25,23,.1);display:flex;flex-direction:column;align-items:center;justify-content:center"><span style="font-size:.34cqw;color:var(--text-secondary);font-weight:700">UBICACIÓN</span></span>
+                    <span style="flex:1;height:1cqw;border-radius:.3cqw;background:var(--color-perla);border:1px solid rgba(28,25,23,.1);display:flex;flex-direction:column;align-items:center;justify-content:center"><span style="font-size:.34cqw;color:var(--text-secondary);font-weight:700">TIPOLOGÍA</span></span>
                   </div>
                   <div style="display:flex;gap:.3cqw;align-items:center">
                     <div style="width:1.5cqw;height:1.5cqw;border-radius:.35cqw;background:var(--accent-color);display:flex;align-items:center;justify-content:center"><span style="font-family:'Sora',sans-serif;font-size:.85cqw;font-weight:700;color:#fff">M</span></div>
@@ -654,6 +664,7 @@ button{font:inherit;color:inherit;cursor:pointer}
                   <span style="width:1.3cqw;height:1.3cqw;border-radius:.35cqw;background:var(--color-perla);display:flex;align-items:center;justify-content:center"><span class="material-symbols-outlined" style="font-size:.75cqw;color:var(--text-secondary)">forms_add_on</span></span>
                   <span style="width:1.3cqw;height:1.3cqw;border-radius:.35cqw;background:var(--accent-color);display:flex;align-items:center;justify-content:center"><span class="material-symbols-outlined" style="font-size:.75cqw;color:#fff">paid</span></span>
                   <span style="width:1.3cqw;height:1.3cqw;border-radius:.35cqw;background:var(--color-perla);display:flex;align-items:center;justify-content:center"><span class="material-symbols-outlined" style="font-size:.75cqw;color:var(--text-secondary)">manufacturing</span></span>
+                  <span style="width:1.3cqw;height:1.3cqw;border-radius:.35cqw;background:var(--color-perla);display:flex;align-items:center;justify-content:center"><span class="material-symbols-outlined" style="font-size:.75cqw;color:var(--text-secondary)">straighten</span></span>
                 </div>
                 <div style="flex:1;border-radius:.6cqw;background:#fff;border:1px solid rgba(28,25,23,.1);padding:.5cqw .6cqw;box-sizing:border-box;display:flex;flex-direction:column;gap:.3cqw;justify-content:center">
                   <div style="display:flex;justify-content:space-between"><span style="width:2.2cqw;height:.38cqw;border-radius:.2cqw;background:rgba(28,25,23,.12)"></span><span style="width:1.2cqw;height:.38cqw;border-radius:.2cqw;background:rgba(28,25,23,.18)"></span></div>
@@ -702,7 +713,20 @@ button{font:inherit;color:inherit;cursor:pointer}
     </div>
   </sc-if>
 
-  <!-- ESCENA 8 · CIERRE SERENO: logo, titular y frase, con fundidos largos sobre una luz cálida que respira -->
+  <!-- DÓNDE ESTAMOS HOY -->
+  <sc-if value="{{ sHoy }}" hint-placeholder-val="{{ false }}">
+    <div style="position:absolute;inset:0;padding:6cqw 6cqw 6.4cqw;box-sizing:border-box;display:flex;flex-direction:column">
+      <div style="flex:none"><div style="font-size:1cqw;letter-spacing:.02em;color:var(--accent-color);font-weight:700;animation:fd .6s var(--e) both">Dónde estamos hoy</div>
+      <div style="font-family:'Sora',sans-serif;font-weight:700;font-size:2.6cqw;color:var(--text-primary);margin-top:.5cqw;animation:fu .7s var(--e) .1s both">Lo que ya funciona y lo que falta encender.</div></div>
+      <div style="flex:1;min-height:0;display:flex;gap:3cqw;margin-top:2.2cqw">
+        <div style="flex:1.18;display:flex;flex-direction:column;gap:1.1cqw"><span style="align-self:flex-start;padding:.4cqw 1cqw;border-radius:999px;background:var(--accent-color);color:#fff;font-size:.8cqw;font-weight:700;animation:fi .5s var(--e) .2s both">Ya funciona</span><div style="flex:1;display:grid;grid-template-columns:1fr 1fr;gap:.9cqw"><div style="display:flex;align-items:center;gap:.9cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);border-radius:1.3cqw;padding:.95cqw 1.1cqw;box-shadow:0 4px 14px rgba(44,44,44,.05);animation:fu .55s var(--e) 0.25s both"><span style="width:2.7cqw;height:2.7cqw;border-radius:50%;background:rgba(184,92,56,.1);display:flex;align-items:center;justify-content:center;flex:none"><span class="material-symbols-outlined" style="font-size:1.35cqw;color:var(--accent-hover)">timeline</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-size:1cqw;font-weight:700;color:var(--text-primary);white-space:nowrap">Platform</span><span style="display:block;font-size:.82cqw;color:var(--text-secondary);margin-top:.15cqw;white-space:nowrap">Ventas y stock en caja</span></span><span class="material-symbols-outlined" style="font-size:1.2cqw;color:var(--success-color)">check</span></div><div style="display:flex;align-items:center;gap:.9cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);border-radius:1.3cqw;padding:.95cqw 1.1cqw;box-shadow:0 4px 14px rgba(44,44,44,.05);animation:fu .55s var(--e) 0.32s both"><span style="width:2.7cqw;height:2.7cqw;border-radius:50%;background:rgba(184,92,56,.1);display:flex;align-items:center;justify-content:center;flex:none"><span class="material-symbols-outlined" style="font-size:1.35cqw;color:var(--accent-hover)">smartphone</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-size:1cqw;font-weight:700;color:var(--text-primary);white-space:nowrap">AppBAUTO</span><span style="display:block;font-size:.82cqw;color:var(--text-secondary);margin-top:.15cqw;white-space:nowrap">Vender y contar en tienda</span></span><span class="material-symbols-outlined" style="font-size:1.2cqw;color:var(--success-color)">check</span></div><div style="display:flex;align-items:center;gap:.9cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);border-radius:1.3cqw;padding:.95cqw 1.1cqw;box-shadow:0 4px 14px rgba(44,44,44,.05);animation:fu .55s var(--e) 0.39s both"><span style="width:2.7cqw;height:2.7cqw;border-radius:50%;background:rgba(184,92,56,.1);display:flex;align-items:center;justify-content:center;flex:none"><span class="material-symbols-outlined" style="font-size:1.35cqw;color:var(--accent-hover)">qr_code_2</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-size:1cqw;font-weight:700;color:var(--text-primary);white-space:nowrap">QR</span><span style="display:block;font-size:.82cqw;color:var(--text-secondary);margin-top:.15cqw;white-space:nowrap">Etiquetas de cada prenda</span></span><span class="material-symbols-outlined" style="font-size:1.2cqw;color:var(--success-color)">check</span></div><div style="display:flex;align-items:center;gap:.9cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);border-radius:1.3cqw;padding:.95cqw 1.1cqw;box-shadow:0 4px 14px rgba(44,44,44,.05);animation:fu .55s var(--e) 0.46s both"><span style="width:2.7cqw;height:2.7cqw;border-radius:50%;background:rgba(184,92,56,.1);display:flex;align-items:center;justify-content:center;flex:none"><span class="material-symbols-outlined" style="font-size:1.35cqw;color:var(--accent-hover)">storefront</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-size:1cqw;font-weight:700;color:var(--text-primary);white-space:nowrap">Catálogo</span><span style="display:block;font-size:.82cqw;color:var(--text-secondary);margin-top:.15cqw;white-space:nowrap">Lo disponible, a la vista</span></span><span class="material-symbols-outlined" style="font-size:1.2cqw;color:var(--success-color)">check</span></div><div style="display:flex;align-items:center;gap:.9cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);border-radius:1.3cqw;padding:.95cqw 1.1cqw;box-shadow:0 4px 14px rgba(44,44,44,.05);animation:fu .55s var(--e) 0.53s both"><span style="width:2.7cqw;height:2.7cqw;border-radius:50%;background:rgba(184,92,56,.1);display:flex;align-items:center;justify-content:center;flex:none"><span class="material-symbols-outlined" style="font-size:1.35cqw;color:var(--accent-hover)">precision_manufacturing</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-size:1cqw;font-weight:700;color:var(--text-primary);white-space:nowrap">Panel Producción</span><span style="display:block;font-size:.82cqw;color:var(--text-secondary);margin-top:.15cqw;white-space:nowrap">Tela, costeo y lotes</span></span><span class="material-symbols-outlined" style="font-size:1.2cqw;color:var(--success-color)">check</span></div><div style="display:flex;align-items:center;gap:.9cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);border-radius:1.3cqw;padding:.95cqw 1.1cqw;box-shadow:0 4px 14px rgba(44,44,44,.05);animation:fu .55s var(--e) 0.60s both"><span style="width:2.7cqw;height:2.7cqw;border-radius:50%;background:rgba(184,92,56,.1);display:flex;align-items:center;justify-content:center;flex:none"><span class="material-symbols-outlined" style="font-size:1.35cqw;color:var(--accent-hover)">inventory_2</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-size:1cqw;font-weight:700;color:var(--text-primary);white-space:nowrap">Panel Stock</span><span style="display:block;font-size:.82cqw;color:var(--text-secondary);margin-top:.15cqw;white-space:nowrap">Ingresos y movimientos</span></span><span class="material-symbols-outlined" style="font-size:1.2cqw;color:var(--success-color)">check</span></div><div style="display:flex;align-items:center;gap:.9cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);border-radius:1.3cqw;padding:.95cqw 1.1cqw;box-shadow:0 4px 14px rgba(44,44,44,.05);animation:fu .55s var(--e) 0.67s both"><span style="width:2.7cqw;height:2.7cqw;border-radius:50%;background:rgba(184,92,56,.1);display:flex;align-items:center;justify-content:center;flex:none"><span class="material-symbols-outlined" style="font-size:1.35cqw;color:var(--accent-hover)">point_of_sale</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-size:1cqw;font-weight:700;color:var(--text-primary);white-space:nowrap">Panel Ventas</span><span style="display:block;font-size:.82cqw;color:var(--text-secondary);margin-top:.15cqw;white-space:nowrap">Gráficos y liquidaciones</span></span><span class="material-symbols-outlined" style="font-size:1.2cqw;color:var(--success-color)">check</span></div><div style="display:flex;align-items:center;gap:.9cqw;background:rgba(255,255,255,.7);border:1px solid rgba(255,255,255,.8);border-radius:1.3cqw;padding:.95cqw 1.1cqw;box-shadow:0 4px 14px rgba(44,44,44,.05);animation:fu .55s var(--e) 0.74s both"><span style="width:2.7cqw;height:2.7cqw;border-radius:50%;background:rgba(184,92,56,.1);display:flex;align-items:center;justify-content:center;flex:none"><span class="material-symbols-outlined" style="font-size:1.35cqw;color:var(--accent-hover)">shopping_bag</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-size:1cqw;font-weight:700;color:var(--text-primary);white-space:nowrap">Centro web</span><span style="display:block;font-size:.82cqw;color:var(--text-secondary);margin-top:.15cqw;white-space:nowrap">Pedidos y contenido</span></span><span class="material-symbols-outlined" style="font-size:1.2cqw;color:var(--success-color)">check</span></div></div></div>
+        <div style="flex:1;display:flex;flex-direction:column;gap:1.1cqw"><span style="align-self:flex-start;padding:.4cqw 1cqw;border-radius:999px;background:var(--color-perla);color:var(--text-secondary);font-size:.8cqw;font-weight:700;animation:fi .5s var(--e) .2s both">Por encender</span><div style="flex:1;display:flex;flex-direction:column;gap:.9cqw"><div style="flex:1;display:flex;align-items:center;gap:1.1cqw;background:rgba(255,255,255,.45);border:1px dashed rgba(184,92,56,.4);border-radius:1.3cqw;padding:0 1.4cqw;animation:fu .55s var(--e) 0.90s both"><span style="width:3cqw;height:3cqw;border-radius:50%;border:1px solid rgba(184,92,56,.35);display:flex;align-items:center;justify-content:center;flex:none;box-sizing:border-box"><span class="material-symbols-outlined" style="font-size:1.45cqw;color:var(--accent-color)">language</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-size:1.1cqw;font-weight:700;color:var(--text-primary)">Tienda web</span><span style="display:block;font-size:.9cqw;line-height:1.4;color:var(--text-secondary);margin-top:.2cqw">Está lista. Falta habilitar bauto.com.co.</span></span><span style="width:3.1cqw;height:1.7cqw;border-radius:999px;background:rgba(28,25,23,.1);position:relative;flex:none"><span style="position:absolute;left:.2cqw;top:.2cqw;width:1.3cqw;height:1.3cqw;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(28,25,23,.25)"></span></span></div><div style="flex:1;display:flex;align-items:center;gap:1.1cqw;background:rgba(255,255,255,.45);border:1px dashed rgba(184,92,56,.4);border-radius:1.3cqw;padding:0 1.4cqw;animation:fu .55s var(--e) 1.06s both"><span style="width:3cqw;height:3cqw;border-radius:50%;border:1px solid rgba(184,92,56,.35);display:flex;align-items:center;justify-content:center;flex:none;box-sizing:border-box"><span class="material-symbols-outlined" style="font-size:1.45cqw;color:var(--accent-color)">smart_toy</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-size:1.1cqw;font-weight:700;color:var(--text-primary)">Asistente de WhatsApp</span><span style="display:block;font-size:.9cqw;line-height:1.4;color:var(--text-secondary);margin-top:.2cqw">Responde en pruebas. Falta la verificación de Meta.</span></span><span style="width:3.1cqw;height:1.7cqw;border-radius:999px;background:rgba(28,25,23,.1);position:relative;flex:none"><span style="position:absolute;left:.2cqw;top:.2cqw;width:1.3cqw;height:1.3cqw;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(28,25,23,.25)"></span></span></div><div style="flex:1;display:flex;align-items:center;gap:1.1cqw;background:rgba(255,255,255,.45);border:1px dashed rgba(184,92,56,.4);border-radius:1.3cqw;padding:0 1.4cqw;animation:fu .55s var(--e) 1.22s both"><span style="width:3cqw;height:3cqw;border-radius:50%;border:1px solid rgba(184,92,56,.35);display:flex;align-items:center;justify-content:center;flex:none;box-sizing:border-box"><span class="material-symbols-outlined" style="font-size:1.45cqw;color:var(--accent-color)">shield</span></span><span style="flex:1;min-width:0"><span style="display:block;font-family:'Sora',sans-serif;font-size:1.1cqw;font-weight:700;color:var(--text-primary)">Niveles de seguridad</span><span style="display:block;font-size:.9cqw;line-height:1.4;color:var(--text-secondary);margin-top:.2cqw">Están listos. Se activan cuando tú decidas.</span></span><span style="width:3.1cqw;height:1.7cqw;border-radius:999px;background:rgba(28,25,23,.1);position:relative;flex:none"><span style="position:absolute;left:.2cqw;top:.2cqw;width:1.3cqw;height:1.3cqw;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(28,25,23,.25)"></span></span></div></div></div>
+      </div>
+      <div style="flex:none;margin-top:1.5cqw;font-family:'Sora',sans-serif;font-size:1.6cqw;font-weight:700;color:var(--accent-hover);animation:fu .6s var(--e) 1.5s both">Tres interruptores, uno a la vez.</div>
+    </div>
+  </sc-if>
+
+  <!-- ESCENA 9 · CIERRE SERENO: logo, titular y frase, con fundidos largos sobre una luz cálida que respira -->
   <sc-if value="{{ s8 }}" hint-placeholder-val="{{ true }}">
     <div style="position:absolute;inset:0;overflow:hidden">
       <div style="position:absolute;left:50%;top:40%;width:86cqw;height:86cqw;transform:translate(-50%,-50%);border-radius:50%;background:radial-gradient(circle,rgba(255,176,128,.30) 0%,rgba(255,176,128,.14) 28%,rgba(255,176,128,0) 62%);opacity:0;pointer-events:none;animation:fi 3s var(--e) .1s forwards,glowBreath 14s ease-in-out 3.1s infinite"></div>
@@ -724,7 +748,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     <sc-if value="{{ modBtnOn }}" hint-placeholder-val="{{ false }}">
       <button onClick="{{ openModGrid }}" style="margin-right:auto;height:2.4cqw;padding:0 1.1cqw;border-radius:var(--radius-pill);border:1px solid var(--circle-border);background:rgba(255,255,255,.55);backdrop-filter:blur(20px);color:var(--text-modal);font-size:.8cqw;font-weight:700;display:flex;align-items:center;gap:.5cqw">
         <span style="display:grid;grid-template-columns:repeat(3,1fr);gap:.14cqw;width:.9cqw"><span style="height:.24cqw;background:var(--accent-color);border-radius:1px"></span><span style="height:.24cqw;background:var(--accent-color);border-radius:1px"></span><span style="height:.24cqw;background:var(--accent-color);border-radius:1px"></span><span style="height:.24cqw;background:var(--accent-color);border-radius:1px"></span><span style="height:.24cqw;background:var(--accent-color);border-radius:1px"></span><span style="height:.24cqw;background:var(--accent-color);border-radius:1px"></span><span style="height:.24cqw;background:var(--accent-color);border-radius:1px"></span><span style="height:.24cqw;background:var(--accent-color);border-radius:1px"></span><span style="height:.24cqw;background:var(--accent-color);border-radius:1px"></span></span>
-        Los 9 módulos
+        Las 10 herramientas
       </button>
     </sc-if>
     <div style="display:flex;align-items:center;gap:.6cqw">
@@ -760,8 +784,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 <script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;:{&quot;width&quot;:1280,&quot;height&quot;:760},&quot;cielo&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Amanece al abrir, anochece al cerrar&quot;,&quot;Según la hora real&quot;,&quot;Siempre de día&quot;,&quot;Siempre de noche&quot;],&quot;default&quot;:&quot;Amanece al abrir, anochece al cerrar&quot;,&quot;tsType&quot;:&quot;string&quot;,&quot;section&quot;:&quot;Presentación&quot;},&quot;flujoAuto&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:true,&quot;tsType&quot;:&quot;boolean&quot;,&quot;section&quot;:&quot;Presentación&quot;}}">
 const SC = [
   {n:'Apertura'}, {n:'El cambio'}, {n:'Los cuatro flujos'},
-  {n:'Venta omnicanal'}, {n:'Auditoría de inventario'}, {n:'Lanzamiento de colección'}, {n:'Movimientos de inventario'},
-  {n:'Seguridad'}, {n:'Cierre'}
+  {n:'Venta omnicanal'}, {n:'Auditoría de inventario'}, {n:'Lanzamiento de colección'}, {n:'Pedido web'},
+  {n:'Seguridad'}, {n:'Dónde estamos hoy'}, {n:'Cierre'}
 ];
 const FIRST_FLOW_SCENE = 3;
 
@@ -784,18 +808,19 @@ const FLOW_STORY = [
    ]},
   {name:'Lanzamiento de colección', eyebrow:'Flujo 3 de 4', title:'De la tela a la web, sin volver a digitar.',
    steps:[
-     {ids:['prod'], who:'tu', mock:'produccion', label:'Costeas el diseño y apruebas el lote'},
+     {ids:['prod'], who:'tu', mock:'produccion', label:'Costeas el diseño y registras el lote'},
      {ids:['dbprod'], who:'solo', mock:'base', label:'Tela, costeo y lote quedan guardados'},
-     {ids:['stock'], who:'solo', mock:'panel', label:'Las prendas nacen en Corte'},
-     {ids:['dbstock'], who:'solo', mock:'base', label:'Entran al inventario, por etapa'},
-     {ids:['qr'], who:'tu', mock:'qr', label:'Imprimes las etiquetas'},
-     {ids:['cat'], who:'solo', mock:'catalogo', label:'La web se reconstruye sola'}
+     {ids:['qr'], who:'tu', mock:'qr', label:'Se abre con el lote cargado: imprimes las etiquetas'},
+     {ids:['stock'], who:'tu', mock:'ingreso', label:'Apruebas el ingreso del lote'},
+     {ids:['dbstock'], who:'solo', mock:'base', label:'Las prendas entran al inventario, por etapa'},
+     {ids:['cat'], who:'solo', mock:'catalogo', label:'El catálogo se actualiza solo'}
    ]},
-  {name:'Movimientos de inventario', eyebrow:'Flujo 4 de 4', title:'Cada prenda que se mueve, la web lo sabe.',
+  {name:'Pedido web', eyebrow:'Flujo 4 de 4', title:'Un pedido en la web llega listo para despachar.', tag:'Lista, por abrir', claim:'El cliente compra y tú despachas. El resto lo hace el sistema solo.',
    steps:[
-     {ids:['stock'], who:'tu', mock:'panel', label:'Mueves o ingresas prendas desde el panel'},
-     {ids:['dbstock'], who:'solo', mock:'base', label:'El movimiento queda registrado'},
-     {ids:['cat'], who:'solo', mock:'catalogo', label:'La web se actualiza sola'}
+     {ids:['tienda'], who:'cliente', mock:'tienda', label:'El cliente elige, paga y deja su dirección'},
+     {ids:['dbventas','dbstock'], who:'solo', mock:'base', label:'La venta se registra y el stock se descuenta'},
+     {ids:['web'], who:'tu', mock:'despacho', label:'Despachas el pedido y anotas la guía'},
+     {ids:['dbweb'], who:'solo', mock:'rastreo', label:'El envío se rastrea hasta la entrega'}
    ]}
 ];
 
@@ -807,32 +832,32 @@ const EXCEL_ROWS = [
 const EXCEL_TABS = ['Ingreso insumos','Costeo','Stock','Lista de precios'];
 const EXCEL_ACTIVE_TAB = 1;
 
-// Sistema solar de la escena "El cambio": centro = las 3 bases (no giran, no se tocan);
+// Sistema solar de la escena "El cambio": centro = las 6 bases (no giran, no se tocan);
 // 4 órbitas concéntricas, radio y duración crecientes hacia afuera (más lejos, más lento).
-const CENTER_DBS = [{id:'dbprod', name:'Producción', sigla:'BPR'}, {id:'dbventas', name:'Ventas', sigla:'BVT'}, {id:'dbstock', name:'Stock', sigla:'BST'}];
+const CENTER_DBS = [{id:'dbprod', name:'Producción', sigla:'BPR'}, {id:'dbventas', name:'Ventas', sigla:'BVT'}, {id:'dbstock', name:'Stock', sigla:'BST'}, {id:'dbweb', name:'Web', sigla:'BWB'}, {id:'dbbot', name:'Bot', sigla:'BBT'}, {id:'dbusu', name:'Usuarios', sigla:'BUS'}];
 const ORBIT_RINGS = [
   {r:14, dur:32, dir:'cw',  planets:[{id:'prod', name:'Panel Producción'},{id:'stock', name:'Panel Stock'},{id:'ventas', name:'Panel Ventas'}]},
-  {r:22, dur:52, dir:'ccw', planets:[{id:'cat', name:'Catálogo'},{id:'qr', name:'QR'}]},
+  {r:22, dur:52, dir:'ccw', planets:[{id:'cat', name:'Catálogo'},{id:'web', name:'Centro web'},{id:'qr', name:'QR'}]},
   {r:30, dur:76, dir:'cw',  planets:[{id:'agente', name:'Agente'},{id:'plat', name:'Platform'},{id:'app', name:'AppBAUTO'}]},
   {r:38, dur:100, dir:'ccw', planets:[{id:'hub', name:'HUB'}]}
 ];
 // Íconos reales del HUB (0. HUB/index.html) — mismo glifo que ya usa cada proyecto en producción.
 const ICONS = {plat:'timeline', app:'smartphone', cat:'storefront', qr:'qr_code_2',
   agente:'smart_toy', prod:'precision_manufacturing', stock:'inventory_2',
-  ventas:'point_of_sale', hub:'shield'};
+  ventas:'point_of_sale', hub:'shield', web:'shopping_bag'};
 // Siglas de 3 letras (decisión del usuario: consistencia visual por encima del 1:1 con el HUB,
 // que usa PLAT/PROD de 4). El resto sí coincide exacto con el HUB real.
-const SIGLAS = {plat:'PLA', app:'APP', cat:'CAT', qr:'QR', agente:'AGT', prod:'PRO', stock:'STK', ventas:'VTA', hub:'HUB'};
+const SIGLAS = {plat:'PLA', app:'APP', cat:'CAT', qr:'QR', agente:'AGT', prod:'PRO', stock:'STK', ventas:'VTA', hub:'HUB', web:'WEB'};
 
 const FLOWS = [
   {name:'Lanzamiento de colección', keys:['bprod','qr','binv','cat'],
-   note:'Se compra la tela y se costea el diseño en la base de Producción. Al aprobar el lote, las prendas nacen en Corte dentro de la base de Inventario, QR imprime sus etiquetas y la web se reconstruye sola.'},
+   note:'Se compra la tela y se costea el diseño en la base de Producción. Al aprobar el lote, las prendas nacen en Corte dentro de la base de Stock, QR imprime sus etiquetas y la web se reconstruye sola.'},
   {name:'Venta omnicanal', keys:['plat','binv','bventas','cat'],
    note:'Se vende en caja: la prenda se descuenta en Tienda, el histórico queda en la base de Ventas y, tres minutos después, la web ya lo sabe. Si era la última unidad, desaparece antes de que alguien la compre dos veces.'},
   {name:'Auditoría y conciliación', keys:['plat','binv','app'],
-   note:'Una venta sin stock digital deja la inconsistencia registrada en la base de Inventario; el arqueo con el celular escanea los estantes y la diferencia se calcula y se cierra sola.'},
+   note:'Una venta sin stock digital deja la inconsistencia registrada en la base de Stock; el arqueo con el celular escanea los estantes y la diferencia se calcula y se cierra sola.'},
   {name:'Cliente en WhatsApp', keys:['agente','binv'],
-   note:'Antes de responder, el asistente consulta las existencias reales en la base de Inventario. Si hace falta, entrega la conversación a una persona.'}
+   note:'Antes de responder, el asistente consulta las existencias reales en la base de Stock. Si hace falta, entrega la conversación a una persona.'}
 ];
 
 // Seguridad real, calibrada contra 0. HUB/README.md y el código (Login, Totp, EmailCode,
@@ -843,84 +868,88 @@ const SEG_LEVELS = [
    chips:['hub'],
    keys:[
      {icon:'password', title:'Contraseña', text:'La clave maestra de la puerta grande.'},
-     {icon:'location_on', title:'Ubicación', text:'Solo a menos de 500 m de un lugar autorizado.'},
+     {icon:'location_on', title:'Ubicación', text:'Solo desde un lugar autorizado.'},
      {icon:'phonelink_lock', title:'Google Authenticator', text:'Un código que cambia cada 30 segundos en el celular.'},
      {icon:'mark_email_read', title:'Código al correo', text:'Seis dígitos que llegan al correo en el momento.'}
    ],
-   extras:[{icon:'power_settings_new', text:'Apagado central'}, {icon:'flight', text:'Excepciones de viaje'}, {icon:'schedule', text:'La sesión caduca a medianoche'}]},
+   extras:[{icon:'power_settings_new', text:'Apagado central'}, {icon:'flight', text:'Excepciones de viaje'}, {icon:'schedule', text:'La sesión se vence sola'}]},
   {num:'2', eyebrow:'Nivel 2', name:'Puerta propia',
    phrase:'Cada herramienta pide su propia clave, la ubicación y un código al correo.',
    chips:['plat','app'],
    keys:[
      {icon:'password', title:'Clave propia', text:'Cada herramienta tiene su contraseña.'},
-     {icon:'location_on', title:'Ubicación autorizada', text:'El mismo radio de 500 m del lugar autorizado.'},
+     {icon:'location_on', title:'Ubicación autorizada', text:'Solo desde un lugar autorizado.'},
      {icon:'mark_email_read', title:'Código al correo', text:'Seis dígitos nuevos cada vez que se entra.'}
    ],
-   extras:[{icon:'login', text:'Antes: entrar por el Nivel 1'}, {icon:'power_settings_new', text:'Recibe el apagado central'}, {icon:'schedule', text:'La sesión caduca a medianoche'}]},
+   extras:[{icon:'login', text:'Antes: entrar por el Nivel 1'}, {icon:'power_settings_new', text:'Recibe el apagado central'}, {icon:'schedule', text:'La sesión se vence sola'}]},
   {num:'3', eyebrow:'Nivel 3', name:'Aprobación por toque',
    phrase:'Un toque desde el celular da un pase de un solo uso; después se oculta y se protege solo.',
-   chips:['prod','qr','stock','ventas','cat','agente'],
+   chips:['prod','qr','stock','ventas','cat','web','agente'],
    keys:[
      {icon:'touch_app', title:'Un toque', text:'Se aprueba en AppBAUTO, desde el celular.'},
      {icon:'looks_one', title:'Pase de un solo uso', text:'Se gasta al primer uso y no se puede repetir.'},
      {icon:'pin_drop', title:'Ubicación del aprobador', text:'Se mide en el celular que aprueba.'},
      {icon:'visibility_off', title:'Se oculta y se protege solo', text:'El panel se vuelve a cerrar por sí mismo.'}
    ],
-   extras:[{icon:'login', text:'Antes: entrar por el Nivel 1'}, {icon:'schedule', text:'La sesión caduca a medianoche'}]}
+   extras:[{icon:'login', text:'Antes: entrar por el Nivel 1'}, {icon:'schedule', text:'La sesión se vence sola'}]}
 ];
-const SEG_CHIP_NAMES = {hub:'HUB', plat:'Platform', app:'AppBAUTO', prod:'Producción', qr:'QR', stock:'Stock', ventas:'Ventas', cat:'Catalogue', agente:'Agente'};
+const SEG_CHIP_NAMES = {hub:'HUB', plat:'Platform', app:'AppBAUTO', prod:'Producción', qr:'QR', stock:'Stock', ventas:'Ventas', cat:'Catálogo', agente:'Agente', web:'Centro web'};
 
 const MODULES = [
+  {id:'web', name:'Centro de Mando web', who:'Tienda web · pedidos y contenido', one:'Atender los pedidos y el contenido de la tienda web desde un solo lugar.',
+   dest:['Por despachar','En camino','Solicitudes','Journal y campañas'],
+   donde:'', inter:'Lee los pedidos en la base de Ventas y guarda envíos, solicitudes y contenido en la base Web.', ext:'', seg:'',
+   auto:'Rastreo de los envíos hasta la entrega.', vis:''},
   {id:'prod', name:'Panel Producción', who:'Vive dentro de la base de Producción · Taller', one:'Costear cada diseño y convertir un lote fabricado en inventario real.',
-   dest:['Compra de tela','Costeo y precio sugerido','Lotes por talla'],
+   dest:['Compra de tela','Costeo por referencia','Lotes por talla','Dimensiones'],
    donde:'Encargado de producción; panel lateral dentro de la base de Producción.',
-   inter:'Aprobar lote siembra las unidades en Corte y dispara la reconstrucción de la web; puede abrir QR con las referencias del lote ya cargadas.',
+   inter:'Al registrar un lote abre QR con las referencias ya cargadas y deja el ingreso listo para aprobar en Stock.',
    ext:'Ninguno directo.', seg:'Pase de un solo uso aprobado desde el celular; panel protegido y ocultamiento automático.',
-   auto:'Descuento de metros de tela al registrar el lote; redespliegue web al aprobar.',
+   auto:'Descuento de metros de tela al registrar el lote.',
    vis:'Captura del botón Aprobar lote y la estación Corte sumando unidades'},
   {id:'qr', name:'QR', who:'Etiquetado', one:'Imprimir la identidad física de cada prenda: etiqueta térmica con referencia y talla.',
    dest:['Cuatro modos de etiqueta','Hoja de 15 stickers','Márgenes con guía'],
    donde:'Taller y bodega; app web de escritorio.',
-   inter:'Lee referencias, precios y existencias de la base de Inventario; recibe los lotes desde Producción.',
+   inter:'Lee referencias, precios y existencias de la base de Stock; recibe los lotes desde Producción.',
    ext:'Ninguno: la hoja se arma en el navegador y no se guarda en ningún lado.',
-   seg:'Pase de un solo uso, ubicación autorizada y sesión de seis horas.',
+   seg:'Pase de un solo uso, ubicación autorizada y sesión que se vence sola.',
    auto:'Autocompletado de precio y nombre; validación de cada referencia contra la base.',
    vis:'Captura de la etiqueta impresa y la hoja 3×5 llenándose'},
   {id:'plat', name:'Platform', who:'Caja y administración', one:'La consola central: vender, ver el stock por etapa, mover prendas y auditar.',
    dest:['Punto de venta con recibo','Matriz Bodega vs Tienda','Mover entre las 5 etapas'],
    donde:'Cajero o administrador; app web en escritorio o tableta en la tienda.',
-   inter:'Escribe ventas, movimientos e inconsistencias en la base de Inventario y deja el histórico en la de Ventas.',
+   inter:'Escribe ventas, movimientos e inconsistencias en la base de Stock y deja el histórico en la de Ventas.',
    ext:'Correo para recibos, alertas de stock crítico, asistente de consultas y mapa de despachos.',
    seg:'Login universal en dos pasos; recibe el apagado central.',
    auto:'Descuento atómico al vender; alertas de stock crítico; recibo por correo.',
    vis:'Captura del punto de venta y la matriz de stock'},
-  {id:'app', name:'AppBauto', who:'Tienda, en el celular', one:'Escanear, contar y conciliar el inventario físico desde el teléfono.',
-   dest:['Escáner continuo','Consolidar conteo','Cotizador de envíos'],
+  {id:'app', name:'AppBAUTO', who:'Tienda, en el celular', one:'Vender, escanear y contar el inventario desde el teléfono.',
+   dest:['Venta desde el celular','Escáner y conteo','Cotizador de envíos'],
    donde:'Bodeguero o auditor; app instalada en el celular.',
-   inter:'Escribe conteos y ajustes en la base de Inventario y dispara la reconstrucción de la web.',
+   inter:'Registra ventas en la base de Ventas y conteos en la de Stock, y actualiza el catálogo.',
    ext:'Servicio de fletes y recibo compartible por WhatsApp.',
    seg:'Login en dos pasos, ubicación autorizada y apagado central; el dueño aprueba desde aquí.',
    auto:'Cálculo de diferencias al consolidar; registro automático en movimientos.',
    vis:'Captura del hero sol/luna y la pantalla de Auditoría'},
-  {id:'stock', name:'Panel Stock', who:'Vive dentro de la base de Inventario', one:'Cuidar la base desde adentro: diagnosticar, alertar, ingresar, mover y conciliar.',
+  {id:'stock', name:'Panel Stock', who:'Vive dentro de la base de Stock', one:'Cuidar la base desde adentro: diagnosticar, alertar, ingresar, mover y conciliar.',
    dest:['Diagnóstico y auto-reparación','Alertas de stock mínimo','Ingreso y movimiento de lotes'],
-   donde:'Administrador; panel lateral dentro de la base de Inventario.',
-   inter:'Es el vigía de la base: detecta cambios en Tienda y le pide a Catalogue reconstruir la web.',
-   ext:'Ninguno directo.', seg:'Pase de un solo uso; ocultar todo y re-protección cada cinco minutos.',
+   donde:'Administrador; panel lateral dentro de la base de Stock.',
+   inter:'Es el vigía de la base: detecta los cambios y le pide al Catálogo que se actualice.',
+   ext:'Ninguno directo.', seg:'Pase de un solo uso; ocultar todo y protección automática.',
    auto:'Espera de tres minutos para agrupar varias ventas en una sola reconstrucción.',
    vis:'Captura de la cuenta regresiva y el panel de Diagnóstico'},
   {id:'ventas', name:'Panel Ventas', who:'Vive dentro de la base de Ventas', one:'Entender las ventas y cerrar cuentas: gráficos, comisiones y despachos.',
-   dest:['Tendencia plurianual','Liquidación por asesor','Despacho comercial'],
+   dest:['Gráficos y tendencia','Consignantes','Salud del negocio','Rendimiento','Flujo de envío'],
    donde:'Gerencia y administración; panel lateral dentro de la base de Ventas.',
    inter:'Lee el histórico de ventas y escribe métricas y liquidaciones.',
    ext:'Guías de transporte y correo para recibos.',
    seg:'Pase de un solo uso; panel protegido y ocultamiento automático.',
    auto:'Tablas y gráficos generados en un clic.',
    vis:'Captura del gráfico de tendencia y la liquidación'},
-  {id:'cat', name:'Catalogue', who:'Web pública', one:'Que la web muestre solo lo que hay en tienda, sin que nadie la toque.',
+  {id:'cat', name:'Catálogo', who:'Catálogo público', one:'Que la web muestre solo lo que hay en tienda, sin que nadie la toque.',
    dest:['Redactar con IA en tono BAUTO','Publicar solo si algo cambió','Sincronizar stock'],
    donde:'Marketing y e-commerce; gestor de escritorio más el sitio público.',
-   inter:'Lee las existencias activas y lo despiertan Producción, AppBauto y Stock.',
+   inter:'Lee las existencias activas; lo despiertan Stock, AppBAUTO y Platform.',
    ext:'Publicación del sitio, redacción con IA y confirmación por alerta.',
    seg:'Pase de un solo uso; reporta su salud por categorías.',
    auto:'Reconstrucción tras cada cambio comercial y comparación de versión para no publicar de más.',
@@ -928,7 +957,7 @@ const MODULES = [
   {id:'agente', name:'Agente', who:'Cliente en WhatsApp', one:'Atender clientes por WhatsApp con existencias reales y la voz de la marca.',
    dest:['Respuestas con stock en vivo','Simulador de pruebas','Monitor de leads'],
    donde:'Clientes en WhatsApp y el equipo en un centro de mando de escritorio.',
-   inter:'Consulta la base de Inventario en tiempo real y valida su pase contra el HUB.',
+   inter:'Consulta la base de Stock en tiempo real y valida su pase contra el HUB.',
    ext:'WhatsApp, inteligencia artificial en cascada y cotización de envío solo si el cliente pregunta.',
    seg:'Pase de un solo uso, deduplicación de mensajes y clave guardada de forma segura.',
    auto:'Envío del flyer de medios de pago; entrega a una persona con tiempo de espera.',
@@ -936,10 +965,10 @@ const MODULES = [
   {id:'hub', name:'HUB', who:'Seguridad · cierre', one:'La puerta única y el tablero de salud de todo el ecosistema.',
    dest:['Puerta de 4 factores','Aprobación con un toque','Cuadrícula y radar de salud'],
    donde:'El dueño; app web de escritorio con aprobación desde el celular.',
-   inter:'Emite los pases a los demás módulos, apaga Platform y AppBauto a distancia y recibe los latidos.',
+   inter:'Emite los pases a los demás módulos, apaga Platform y AppBAUTO a distancia y recibe los latidos.',
    ext:'Correo para los códigos de acceso.',
    seg:'Es la seguridad: cuatro factores, excepciones de viaje y apagado central.',
-   auto:'Latido de cada módulo y sesiones que expiran a medianoche.',
+   auto:'Latido de cada herramienta y sesiones que se vencen solas.',
    vis:'Captura de la cuadrícula de puntos y el dock de círculos'}
 ];
 
@@ -952,6 +981,8 @@ class Component extends DCLogic {
    * @Propósito: Arranque del componente. Contexto: se eliminó de la hoja de estilos la regla global de "reducir movimiento" del
    *             sistema, que congelaba todas las animaciones en equipos que la traían activa (un HP de presentación); la
    *             presentación se mueve igual en cualquier equipo.
+   * @Decisión: 2026-12-24, las flechas del teclado se escuchan en la ventana (this.flechas) y ya no en el lienzo, para que
+   *            respondan sin hacer clic primero. Se ignoran con Alt, Ctrl o Cmd para no pisar los atajos del navegador.
    * @Capa: Funcional
    * @Riesgo_Evaluado: Bajo
    */
@@ -961,9 +992,15 @@ class Component extends DCLogic {
     }, 4200);
     this.esc = (ev) => { if (ev.key === 'Escape') this.setState(s => s.open ? {open:null} : {modGrid:false}); };
     window.addEventListener('keydown', this.esc);
+    this.flechas = (ev) => {
+      if (ev.altKey || ev.ctrlKey || ev.metaKey) return;
+      if (ev.key === 'ArrowRight') this.adv(1);
+      if (ev.key === 'ArrowLeft') this.adv(-1);
+    };
+    window.addEventListener('keydown', this.flechas);
     this.heroT = setTimeout(() => this.heroStart(), 120);
   }
-  componentWillUnmount(){ clearInterval(this.t); clearTimeout(this.secT); clearTimeout(this.heroT); this.heroStop(); window.removeEventListener('keydown', this.esc); }
+  componentWillUnmount(){ clearInterval(this.t); clearTimeout(this.secT); clearTimeout(this.heroT); this.heroStop(); window.removeEventListener('keydown', this.esc); window.removeEventListener('keydown', this.flechas); }
 
   /**
    * @BAUTO_REFACTOR 2026-10-14
@@ -1182,6 +1219,10 @@ class Component extends DCLogic {
    *             a tiempos distintos (cierre sereno, sin luna). Cambio: la escena 7 pasa del mapa de ocho candados al
    *             acordeón de 3 niveles (secBands: proyectos, frase de seguridad y llaves por nivel); se elimina el
    *             código del mapa viejo (apps, bases, conexiones, etapas, latidos, capas).
+   *             Cambio (2026-12-24): escena 8 «Dónde estamos hoy» (sHoy) y el Cierre pasa a la 9; 6 bases en el centro,
+   *             10 herramientas, paso «Cliente» en los flujos y etiqueta por flujo (story.tag).
+   * @Decisión: 2026-12-24, aprobado por el dueño: la tienda web, WhatsApp y los niveles se muestran como «por encender»
+   *            porque aún no están activos, y no se publican datos exactos de seguridad (el enlace es público).
    * @Capa: Estética
    * @Riesgo_Evaluado: Bajo
    */
@@ -1195,7 +1236,7 @@ class Component extends DCLogic {
     // Nombres legibles de cada nodo (planeta o base), para el riel lineal del flujo.
     const NODE_NAMES = {};
     ORBIT_RINGS.forEach(r => r.planets.forEach(p => { NODE_NAMES[p.id] = p.name; }));
-    CENTER_DBS.forEach(d => { NODE_NAMES[d.id] = 'Base '+d.name; });
+    CENTER_DBS.forEach(d => { NODE_NAMES[d.id] = 'Base '+d.name; }); NODE_NAMES.tienda = 'Tienda web';
 
     // --- Escena 2: panorama de los 4 flujos (una fila por flujo, cápsulas del riel) ---
     const panoRows = FLOW_STORY.map((f, fi) => {
@@ -1207,8 +1248,8 @@ class Component extends DCLogic {
         showArrow: si < f.steps.length - 1,
         st:{display:'inline-flex', alignItems:'center', gap:'.4cqw', padding:'.42cqw .95cqw', borderRadius:'.9cqw',
           fontFamily:"'Plus Jakarta Sans',sans-serif", fontSize:'.86cqw', fontWeight:700, whiteSpace:'nowrap',
-          border:'1px dashed '+(st.who === 'tu' ? 'var(--accent-color)' : 'rgba(184,92,56,.35)'),
-          background: st.who === 'tu' ? (hot ? 'var(--accent-color)' : 'rgba(184,92,56,.14)') : (hot ? 'rgba(184,92,56,.12)' : 'rgba(28,25,23,.03)'),
+          border: st.who === 'cliente' ? '1px solid rgba(184,92,56,.55)' : '1px dashed '+(st.who === 'tu' ? 'var(--accent-color)' : 'rgba(184,92,56,.35)'),
+          background: st.who === 'cliente' ? '#fff' : st.who === 'tu' ? (hot ? 'var(--accent-color)' : 'rgba(184,92,56,.14)') : (hot ? 'rgba(184,92,56,.12)' : 'rgba(28,25,23,.03)'),
           color: st.who === 'tu' ? (hot ? '#fff' : 'var(--accent-hover)') : (hot ? 'var(--accent-hover)' : 'var(--text-secondary)'),
           transition:'background .4s var(--e), color .4s var(--e)'},
         arrowSt:{fontSize:'.9cqw', color:'var(--text-secondary)', opacity:.45, margin:'0 .45cqw'}
@@ -1243,7 +1284,7 @@ class Component extends DCLogic {
         label: st.label, isTu, n: si + 1, showArrow: si < storyData.steps.length - 1,
         names: st.ids.map(id => NODE_NAMES[id] || id).join(' · '),
         mockVenta: st.mock === 'venta', mockBase: st.mock === 'base', mockPanel: st.mock === 'panel',
-        mockEscaneo: st.mock === 'escaneo', mockCatalogo: st.mock === 'catalogo', mockProduccion: st.mock === 'produccion', mockQr: st.mock === 'qr',
+        mockEscaneo: st.mock === 'escaneo', mockCatalogo: st.mock === 'catalogo', mockProduccion: st.mock === 'produccion', mockQr: st.mock === 'qr', mockTienda: st.mock === 'tienda', mockDespacho: st.mock === 'despacho', mockRastreo: st.mock === 'rastreo', mockIngreso: st.mock === 'ingreso',
         cardSt:{display:'flex', flexDirection:'column', gap:'.7cqw', width:cardW+'cqw', flex:'none',
           animation:'fu .55s var(--e) both', animationDelay:(0.25+si*0.22)+'s'},
         mockSt:{position:'absolute', left:'50%', top:'50%', width:'12.6cqw', height:'8.6cqw', marginLeft:'-6.3cqw', marginTop:'-4.3cqw',
@@ -1252,8 +1293,8 @@ class Component extends DCLogic {
           background:'#fff', border:'1px solid '+(isTu ? 'rgba(184,92,56,.55)' : 'rgba(28,25,23,.1)'),
           boxShadow: isTu ? '0 8px 22px rgba(184,92,56,.16)' : '0 6px 18px rgba(44,44,44,.06)'},
         whoSt:{alignSelf:'flex-start', padding:'.22cqw .6cqw', borderRadius:'999px', fontSize:'.62cqw', fontWeight:800, letterSpacing:'.1em', textTransform:'uppercase',
-          background: isTu ? 'var(--accent-color)' : 'var(--color-perla)', color: isTu ? '#fff' : 'var(--text-secondary)'},
-        who: isTu ? 'Tú' : 'Solo',
+          background: isTu ? 'var(--accent-color)' : (st.who === 'cliente' ? 'rgba(184,92,56,.14)' : 'var(--color-perla)'), color: isTu ? '#fff' : (st.who === 'cliente' ? 'var(--accent-hover)' : 'var(--text-secondary)')},
+        who: isTu ? 'Tú' : (st.who === 'cliente' ? 'Cliente' : 'Solo'),
         namesSt:{fontFamily:"'Sora',sans-serif", fontSize:'.86cqw', fontWeight:700, color:'var(--text-primary)', lineHeight:1.25},
         labelSt:{fontSize:'.8cqw', lineHeight:1.45, color:'var(--text-modal)'},
         arrowSt:{flex:'none', width:'1.8cqw', height:frameH.toFixed(2)+'cqw', display:'flex', alignItems:'center', justifyContent:'center',
@@ -1261,8 +1302,8 @@ class Component extends DCLogic {
       };
     });
     const story = {
-      eyebrow: storyData.eyebrow, title: storyData.title, name: storyData.name,
-      claim: 'De '+storyData.steps.length+' pasos, tocas '+storyTu+'. El resto lo hace el sistema solo.',
+      eyebrow: storyData.eyebrow, title: storyData.title, tag: storyData.tag||'', hasTag: !!storyData.tag, name: storyData.name,
+      claim: storyData.claim || 'De '+storyData.steps.length+' pasos, tocas '+storyTu+'. El resto lo hace el sistema solo.',
       steps: storySteps
     };
 
@@ -1334,7 +1375,7 @@ class Component extends DCLogic {
 
     // --- Sistema solar: un solo renderizador, dos usos ---
     //  · escena 1 (ambiental): nace pieza por pieza, gira, nombre solo al pasar el mouse
-    //  · capa "Los 9 módulos": más grande, gira, nombre siempre visible
+    //  · capa "Las 10 herramientas": más grande, gira, nombre siempre visible
     // Profundidad en el mismo plano (sombra, saturación y brillo interno decrecen hacia afuera).
     const DEPTH = [
       {shadow:'0 4px 7px rgba(28,25,23,.22)', filter:'saturate(1.08)', ring:'rgba(28,25,23,.20)',
@@ -1351,12 +1392,12 @@ class Component extends DCLogic {
       const namesAlways = opts.names;    // nombre visible siempre (capa) o solo en hover (escena 1)
       const E = 'cubic-bezier(.4,0,.2,1)';
       const centerDbs = CENTER_DBS.map((db, k) => {
-        const ang = (-90 + k*120) * Math.PI/180, cr = 2.1, labelR = 7.4;
+        const ang = (-90 + k*(360/CENTER_DBS.length)) * Math.PI/180, cr = 2.7, labelR = 7.1;
         const hot = s.hoverId === db.id;
         return {name: db.sigla,
           wrapSt:{position:'absolute', left:0, top:0, width:0, height:0},
           dotSt:{position:'absolute', left:(cr*Math.cos(ang))+'cqmin', top:(cr*Math.sin(ang))+'cqmin',
-            transform:'translate(-50%,-50%)', width:'6cqmin', height:'6cqmin', borderRadius:'50%',
+            transform:'translate(-50%,-50%)', width:'5cqmin', height:'5cqmin', borderRadius:'50%',
             background: hot ? 'rgba(184,92,56,.8)' : 'rgba(184,92,56,.18)', border:'1.5px solid rgba(184,92,56,.45)',
             mixBlendMode:'multiply', zIndex:k+1, transition:'background .45s '+E,
             animation: born ? 'popc .6s '+E+' '+(0.25+k*0.09)+'s both' : 'none'},
@@ -1439,7 +1480,7 @@ class Component extends DCLogic {
     const isNight = cielo === 'Siempre de noche' ? true
       : cielo === 'Siempre de día' ? false
       : cielo === 'Según la hora real' ? (h < 6 || h >= 18)
-      : i === 8;
+      : i === 9;
     const orb = (setting) => ({position:'absolute', left:'50%', top:'50%', width:'30cqw', height:'30cqw',
       marginLeft:'-15cqw', marginTop:'-19cqw', borderRadius:'50%', pointerEvents:'none',
       background: isNight
@@ -1453,9 +1494,9 @@ class Component extends DCLogic {
     //  · Platform → 'pos' (buscador, venta, medios de pago — POS real)
     //  · QR → 'qr' (hoja de 15 stickers, no una sola etiqueta)
     //  · Panel Stock → 'stocktabs' (las 5 pestañas reales del sidebar)
-    const MOCK_BY_ID = {prod:'produccion', stock:'stocktabs', ventas:'panel', cat:'catalogo', qr:'qr', agente:'chat', plat:'pos', app:'escaneo', hub:'hub'};
+    const MOCK_BY_ID = {prod:'produccion', stock:'stocktabs', ventas:'panel', cat:'catalogo', qr:'qr', agente:'chat', plat:'pos', app:'escaneo', hub:'hub', web:'centro'};
     const mk = openM ? (MOCK_BY_ID[openM.id] || 'panel') : 'panel';
-    const detMock = {pos:mk==='pos', chat:mk==='chat', stocktabs:mk==='stocktabs', panel:mk==='panel', escaneo:mk==='escaneo', catalogo:mk==='catalogo', produccion:mk==='produccion', qr:mk==='qr', hub:mk==='hub'};
+    const detMock = {pos:mk==='pos', chat:mk==='chat', stocktabs:mk==='stocktabs', panel:mk==='panel', escaneo:mk==='escaneo', catalogo:mk==='catalogo', produccion:mk==='produccion', qr:mk==='qr', hub:mk==='hub', centro:mk==='centro'};
     const detMockSt = {position:'absolute', left:'50%', top:'50%', width:'12.6cqw', height:'8.6cqw', marginLeft:'-6.3cqw', marginTop:'-4.3cqw', transform:'scale(2)', transformOrigin:'center'};
     const detFlows = openM ? FLOW_STORY.map((f, fi) => ({f, fi})).filter(x => x.f.steps.some(st => st.ids.indexOf(openM.id) >= 0))
       .map(x => ({name:'Flujo '+(x.fi+1)+' · '+x.f.name, go:() => this.go(FIRST_FLOW_SCENE + x.fi)})) : [];
@@ -1467,8 +1508,8 @@ class Component extends DCLogic {
     ] : [];
 
     return {
-      s0:i===0, s1:i===1, s2:i===2, s7:i===7, s8:i===8, secOn, storyOn, modGridOn:!!s.modGrid, modBtnOn: i>=2 && i<=7 && !s.modGrid,
-      chromeLogoOn: i!==0 && i!==8,
+      s0:i===0, s1:i===1, s2:i===2, s7:i===7, sHoy:i===8, s8:i===9, secOn, storyOn, modGridOn:!!s.modGrid, modBtnOn: i>=2 && i<=8 && !s.modGrid,
+      chromeLogoOn: i!==0 && i!==9,
       orbStyle:orb(false),
       excelCols, excelRows, excelTabs, centerSt, centerDbs:solar1.centerDbs, orbitRings:solar1.orbitRings,
       bigCenterDbs:solarBig.centerDbs, bigOrbitRings:solarBig.orbitRings,
@@ -1482,7 +1523,6 @@ class Component extends DCLogic {
       detFlows, detHasFlows:detFlows.length>0, detMock, detMockSt,
       next:() => this.adv(1), prev:() => this.adv(-1), restart:() => this.go(0),
       close:() => this.setState({open:null}),
-      onKey:(ev) => { if (ev.key === 'ArrowRight') this.adv(1); if (ev.key === 'ArrowLeft') this.adv(-1); }
     };
   }
 }
