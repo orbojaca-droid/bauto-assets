@@ -45,6 +45,8 @@ button{font:inherit;color:inherit;cursor:pointer}
 @keyframes beatColor{0%,100%{opacity:.55}50%{opacity:1}}
 .material-symbols-outlined{font-variation-settings:'opsz' 24;line-height:1;user-select:none}
 @keyframes breathe{0%,100%{box-shadow:0 0 0 0 rgba(184,92,56,0)}50%{box-shadow:0 0 0 .6cqw rgba(184,92,56,.14)}}
+@keyframes luzEntra{0%{left:100%;opacity:0}12%{opacity:1}48%{opacity:1}60%,100%{left:0;opacity:0}}
+@keyframes luzSale{0%{left:0;opacity:0}12%{opacity:1}48%{opacity:1}60%,100%{left:100%;opacity:0}}
 @keyframes spinCW{from{transform:rotate(0deg)}to{transform:rotate(360deg)}}
 @keyframes spinCCW{from{transform:rotate(0deg)}to{transform:rotate(-360deg)}}
 @keyframes cardIn{from{opacity:0;transform:translate(-50%,-48%) scale(.97)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
@@ -101,7 +103,7 @@ button{font:inherit;color:inherit;cursor:pointer}
     <span style="position:absolute;left:6cqw;top:14cqw;padding:.4cqw 1cqw;border-radius:999px;background:var(--color-perla);color:var(--text-secondary);font-size:.75cqw;font-weight:700;letter-spacing:.06em;text-transform:uppercase;animation:fi .5s var(--e) .2s both">Antes</span>
     <span style="position:absolute;left:52%;top:14cqw;padding:.4cqw 1cqw;border-radius:999px;background:var(--accent-color);color:#fff;font-size:.75cqw;font-weight:700;letter-spacing:.06em;text-transform:uppercase;animation:fi .5s var(--e) .2s both">Ahora</span>
 
-    <div style="position:absolute;left:0;top:17cqw;bottom:0;width:50%;display:flex;align-items:center;justify-content:center;padding:2cqw 3cqw 2cqw 6cqw;box-sizing:border-box">
+    <div style="position:absolute;left:0;top:10.9cqw;height:40cqw;width:50%;display:flex;align-items:center;justify-content:center;padding:2cqw 3cqw 2cqw 6cqw;box-sizing:border-box">
       <div style="width:100%;max-width:34cqw;background:#fff;border:1px solid rgba(28,25,23,.1);border-radius:1.4cqw;box-shadow:0 10px 30px rgba(44,44,44,.08);overflow:hidden;animation:excelIn .6s var(--e) .15s both">
         <div style="padding:.9cqw 1.1cqw;border-bottom:1px solid rgba(28,25,23,.08);display:flex;align-items:center;gap:.5cqw">
           <span style="width:1.1cqw;height:1.1cqw;border-radius:.3cqw;background:var(--success-color);flex:none"></span>
@@ -135,34 +137,32 @@ button{font:inherit;color:inherit;cursor:pointer}
       </div>
     </div>
 
-    <div style="position:absolute;right:0;top:17cqw;bottom:0;width:50%;container-type:size;padding:1cqw 3cqw 1cqw 1cqw;box-sizing:border-box">
+    <div style="position:absolute;left:54.6%;top:10.7cqw;height:40cqw;width:44%;container-type:size">
       <div style="position:relative;width:100%;height:100%">
         <sc-for list="{{ orbitRings }}" as="ring" hint-placeholder-count="4">
           <div style="{{ ring.circleSt }}"></div>
         </sc-for>
 
         <div style="{{ centerSt }}">
+          <div style="{{ solSt }}"><span class="material-symbols-outlined" style="font-size:4.4cqmin">database</span><span style="font-family:'Sora',sans-serif;font-weight:700;font-size:2.3cqmin;line-height:1">Los datos</span></div>
           <sc-for list="{{ centerDbs }}" as="db" hint-placeholder-count="3">
             <div style="{{ db.wrapSt }}">
               <div style="{{ db.dotSt }}"></div>
-              <div style="{{ db.labelSt }}">{{ db.name }}</div>
             </div>
           </sc-for>
         </div>
 
         <sc-for list="{{ orbitRings }}" as="ring" hint-placeholder-count="4">
           <div style="{{ ring.spinSt }}">
+            <sc-for list="{{ ring.planets }}" as="p" hint-placeholder-count="3"><div style="{{ p.raySt }}"><span style="{{ p.luzSt }}"></span></div></sc-for>
             <sc-for list="{{ ring.planets }}" as="p" hint-placeholder-count="3">
               <div style="{{ p.slotSt }}">
                 <div style="{{ p.counterSt }}">
                   <div style="{{ p.bornSt }}">
                     <button onClick="{{ p.pick }}" onMouseEnter="{{ p.enter }}" onMouseLeave="{{ p.leave }}" style="{{ p.dotSt }}">
                       <span class="material-symbols-outlined" style="{{ p.iconSt }}">{{ p.icon }}</span>
-                      <span style="{{ p.siglaSt }}">{{ p.sigla }}</span>
                     </button>
-                    <sc-if value="{{ p.showName }}">
-                      <div style="{{ p.nameSt }}">{{ p.name }}</div>
-                    </sc-if>
+                    <div style="{{ p.nameSt }}">{{ p.name }}</div>
                   </div>
                 </div>
               </div>
@@ -476,27 +476,27 @@ button{font:inherit;color:inherit;cursor:pointer}
       </div>
 
       <div style="position:absolute;left:6cqw;right:6cqw;top:11cqw;bottom:6.2cqw;container-type:size">
-        <div style="position:relative;width:100%;height:100%;transform:scale(1.22);transform-origin:center center">
+        <div style="position:relative;width:100%;height:100%;transform:scale(1.02);transform-origin:center center">
           <sc-for list="{{ bigOrbitRings }}" as="ring" hint-placeholder-count="4">
             <div style="{{ ring.circleSt }}"></div>
           </sc-for>
           <div style="{{ centerSt }}">
-            <sc-for list="{{ bigCenterDbs }}" as="db" hint-placeholder-count="3">
+            <div style="{{ solSt }}"><span class="material-symbols-outlined" style="font-size:4.4cqmin">database</span><span style="font-family:'Sora',sans-serif;font-weight:700;font-size:2.3cqmin;line-height:1">Los datos</span></div>
+          <sc-for list="{{ bigCenterDbs }}" as="db" hint-placeholder-count="3">
               <div style="{{ db.wrapSt }}">
                 <div style="{{ db.dotSt }}"></div>
-                <div style="{{ db.labelSt }}">{{ db.name }}</div>
               </div>
             </sc-for>
           </div>
           <sc-for list="{{ bigOrbitRings }}" as="ring" hint-placeholder-count="4">
             <div style="{{ ring.spinSt }}">
+              <sc-for list="{{ ring.planets }}" as="p" hint-placeholder-count="3"><div style="{{ p.raySt }}"><span style="{{ p.luzSt }}"></span></div></sc-for>
               <sc-for list="{{ ring.planets }}" as="p" hint-placeholder-count="3">
                 <div style="{{ p.slotSt }}">
                   <div style="{{ p.counterSt }}">
                     <div style="{{ p.bornSt }}">
                       <button onClick="{{ p.pick }}" onMouseEnter="{{ p.enter }}" onMouseLeave="{{ p.leave }}" style="{{ p.dotSt }}">
                         <span class="material-symbols-outlined" style="{{ p.iconSt }}">{{ p.icon }}</span>
-                        <span style="{{ p.siglaSt }}">{{ p.sigla }}</span>
                       </button>
                       <div style="{{ p.nameSt }}">{{ p.name }}</div>
                     </div>
@@ -863,15 +863,17 @@ const EXCEL_ROWS = [
 const EXCEL_TABS = ['Ingreso insumos','Costeo','Stock','Lista de precios'];
 const EXCEL_ACTIVE_TAB = 1;
 
-// Sistema solar de la escena "El cambio": centro = las 6 bases (no giran, no se tocan);
-// 4 órbitas concéntricas, radio y duración crecientes hacia afuera (más lejos, más lento).
-const CENTER_DBS = [{id:'dbprod', name:'Producción', sigla:'BPR'}, {id:'dbventas', name:'Ventas', sigla:'BVT'}, {id:'dbstock', name:'Stock', sigla:'BST'}, {id:'dbweb', name:'Web', sigla:'BWB'}, {id:'dbbot', name:'Bot', sigla:'BBT'}, {id:'dbusu', name:'Usuarios', sigla:'BUS'}];
+// Sistema solar de «El cambio» y de «Las 10 herramientas» (2026-12-25): un sol, «Los datos», con las 6 bases como
+// puntos alrededor, y 4 órbitas. Cada herramienta tiene su propio ángulo y todas giran juntas: así las líneas que las
+// unen al centro no se tuercen y ningún nombre tapa a otro. Si se agrega una, dejar al menos 36° con sus vecinas.
+const CENTER_DBS = [{id:'dbprod', name:'Producción'}, {id:'dbventas', name:'Ventas'}, {id:'dbstock', name:'Stock'}, {id:'dbweb', name:'Web'}, {id:'dbbot', name:'Bot'}, {id:'dbusu', name:'Usuarios'}];
 const ORBIT_RINGS = [
-  {r:14, dur:32, dir:'cw',  planets:[{id:'prod', name:'Panel Producción'},{id:'stock', name:'Panel Stock'},{id:'ventas', name:'Panel Ventas'}]},
-  {r:22, dur:52, dir:'ccw', planets:[{id:'cat', name:'Catálogo'},{id:'web', name:'Centro web'},{id:'qr', name:'QR'}]},
-  {r:30, dur:76, dir:'cw',  planets:[{id:'agente', name:'Agente'},{id:'plat', name:'Platform'},{id:'app', name:'AppBAUTO'}]},
-  {r:38, dur:100, dir:'ccw', planets:[{id:'hub', name:'HUB'}]}
+  {r:20, planets:[{id:'prod', name:'Panel Producción', ang:0},{id:'stock', name:'Panel Stock', ang:108},{id:'ventas', name:'Panel Ventas', ang:216}]},
+  {r:29.5, planets:[{id:'cat', name:'Catálogo', ang:72},{id:'web', name:'Centro web', ang:180},{id:'qr', name:'QR', ang:288}]},
+  {r:39.5, planets:[{id:'agente', name:'Agente', ang:36},{id:'plat', name:'Platform', ang:144},{id:'app', name:'AppBAUTO', ang:252}]},
+  {r:45, planets:[{id:'hub', name:'HUB', ang:324}]}
 ];
+const ORBIT_DUR = 170; // segundos por vuelta; todas giran juntas, así las líneas al centro nunca se tuercen
 // Íconos reales del HUB (0. HUB/index.html) — mismo glifo que ya usa cada proyecto en producción.
 const ICONS = {plat:'timeline', app:'smartphone', cat:'storefront', qr:'qr_code_2',
   agente:'smart_toy', prod:'precision_manufacturing', stock:'inventory_2',
@@ -1260,6 +1262,8 @@ class Component extends DCLogic {
    *            «Las seis bases» (sBases, 10) y «Las formas de vender» (sVender, 11), entre «El cambio» y «Los flujos».
    *            2026-12-25, pedido del dueño: sale «Dónde estamos hoy» y entra «Servicios de afuera» (sAfuera, 8), antes de
    *            Seguridad; la presentación es para conocer el ecosistema, no para contar qué falta.
+   *            2026-12-25, aprobado por el dueño: el sistema solar muestra nombres completos en vez de siglas, un sol
+   *            en el centro (solSt) y la conexión con los datos (raySt, la línea; luzSt, el punto que la recorre).
    * @Capa: Estética
    * @Riesgo_Evaluado: Bajo
    */
@@ -1411,8 +1415,7 @@ class Component extends DCLogic {
     }));
 
     // --- Sistema solar: un solo renderizador, dos usos ---
-    //  · escena 1 (ambiental): nace pieza por pieza, gira, nombre solo al pasar el mouse
-    //  · capa "Las 10 herramientas": más grande, gira, nombre siempre visible
+    //  · escena 1 y capa «Las 10 herramientas»: nace pieza por pieza, gira y muestra el nombre completo de cada una
     // Profundidad en el mismo plano (sombra, saturación y brillo interno decrecen hacia afuera).
     const DEPTH = [
       {shadow:'0 4px 7px rgba(28,25,23,.22)', filter:'saturate(1.08)', ring:'rgba(28,25,23,.20)',
@@ -1426,63 +1429,57 @@ class Component extends DCLogic {
     ];
     const solar = (opts) => {
       const born = opts.born;            // coreografía de nacimiento al montar
-      const namesAlways = opts.names;    // nombre visible siempre (capa) o solo en hover (escena 1)
       const E = 'cubic-bezier(.4,0,.2,1)';
       const centerDbs = CENTER_DBS.map((db, k) => {
-        const ang = (-90 + k*(360/CENTER_DBS.length)) * Math.PI/180, cr = 2.7, labelR = 7.1;
+        const ang = (-90 + k*(360/CENTER_DBS.length)) * Math.PI/180, cr = 10.2;
         const hot = s.hoverId === db.id;
-        return {name: db.sigla,
+        return {name: db.name,
           wrapSt:{position:'absolute', left:0, top:0, width:0, height:0},
           dotSt:{position:'absolute', left:(cr*Math.cos(ang))+'cqmin', top:(cr*Math.sin(ang))+'cqmin',
-            transform:'translate(-50%,-50%)', width:'5cqmin', height:'5cqmin', borderRadius:'50%',
-            background: hot ? 'rgba(184,92,56,.8)' : 'rgba(184,92,56,.18)', border:'1.5px solid rgba(184,92,56,.45)',
-            mixBlendMode:'multiply', zIndex:k+1, transition:'background .45s '+E,
-            animation: born ? 'popc .6s '+E+' '+(0.25+k*0.09)+'s both' : 'none'},
-          labelSt:{position:'absolute', left:(labelR*Math.cos(ang))+'cqmin', top:(labelR*Math.sin(ang))+'cqmin',
-            transform:'translate(-50%,-50%)', zIndex:10, fontFamily:"'Sora',sans-serif", fontSize:'1.8cqmin', fontWeight:700,
-            color:'var(--accent-hover)', opacity:.85, whiteSpace:'nowrap',
-            animation: born ? 'fi .5s '+E+' '+(0.5+k*0.09)+'s both' : 'none'}};
+            transform:'translate(-50%,-50%)', width:'1.9cqmin', height:'1.9cqmin', borderRadius:'50%',
+            background: hot ? 'var(--accent-hover)' : 'var(--accent-color)', border:'.35cqmin solid #FBFAF7', boxSizing:'border-box', zIndex:k+1, transition:'background .45s '+E,
+            animation: born ? 'popc .6s '+E+' '+(0.25+k*0.09)+'s both' : 'none'}};
       });
       let bornIdx = 0;
       const orbitRings = ORBIT_RINGS.map((ring, ri) => {
-        const n = ring.planets.length;
         const depth = DEPTH[ri] || DEPTH[DEPTH.length-1];
-        const paused = s.hoverRing === ri || !!openM;
-        const spinAnim = (ring.dir === 'cw' ? 'spinCW' : 'spinCCW')+' '+ring.dur+'s linear infinite';
-        const counterAnim = (ring.dir === 'cw' ? 'spinCCW' : 'spinCW')+' '+ring.dur+'s linear infinite';
+        const paused = s.hoverRing !== null || !!openM;
+        const spinAnim = 'spinCW '+ORBIT_DUR+'s linear infinite';
+        const counterAnim = 'spinCCW '+ORBIT_DUR+'s linear infinite';
         const planets = ring.planets.map((p, pi) => {
-          const ang = (-90 + pi*(360/n)) * Math.PI/180;
+          const deg = -90 + p.ang, ang = deg * Math.PI/180;
           const x = ring.r * Math.cos(ang), y = ring.r * Math.sin(ang);
           const hot = s.hoverId === p.id;
-          const delay = 0.75 + (bornIdx++) * 0.06;
+          const idx = bornIdx++, delay = 0.9 + idx * 0.09;
           return {
-            name: p.name, icon: ICONS[p.id] || 'circle', sigla: SIGLAS[p.id] || '',
-            showName: namesAlways || hot,
+            name: p.name, icon: ICONS[p.id] || 'circle',
+            // línea al centro y punto de luz que la recorre: unos van hacia los datos y otros vuelven
+            raySt:{position:'absolute', left:'50%', top:'50%', width:(ring.r-5.2-11.8)+'cqmin', height:'1px', transformOrigin:'0 50%',
+              transform:'rotate('+deg+'deg) translateX(11.8cqmin)', background: hot ? 'rgba(184,92,56,.75)' : 'rgba(184,92,56,.26)', pointerEvents:'none',
+              transition:'background .3s '+E, animation: born ? 'fi .6s '+E+' '+(delay+0.25).toFixed(2)+'s both' : 'none'},
+            luzSt:{position:'absolute', top:'50%', left:0, width:'1.1cqmin', height:'1.1cqmin', margin:'-.55cqmin 0 0 -.55cqmin', borderRadius:'50%',
+              background:'var(--accent-color)', boxShadow:'0 0 1.4cqmin rgba(184,92,56,.55)', opacity:0,
+              animation:(idx % 2 ? 'luzSale' : 'luzEntra')+' 5.2s ease-in-out '+(2.2+(idx*1.7)%5.2).toFixed(2)+'s infinite'},
             pick: (ev) => this.explode(p.id, ev && ev.currentTarget),
             enter: () => this.setState({hoverRing: ri, hoverId: p.id}),
             leave: () => this.setState({hoverRing: null, hoverId: null}),
             slotSt:{position:'absolute', left:'50%', top:'50%', transform:'translate(-50%,-50%) translate('+x+'cqmin,'+y+'cqmin)'},
             counterSt:{position:'relative', animation: counterAnim, animationPlayState: paused ? 'paused' : 'running',
               display:'flex', flexDirection:'column', alignItems:'center', gap:'.55cqmin'},
-            bornSt:{animation: born ? 'bornIn .55s '+E+' '+delay.toFixed(2)+'s both' : 'none', display:'flex', flexDirection:'column', alignItems:'center', gap:'.55cqmin'},
-            dotSt:{width:'6.5cqmin', height:'6.5cqmin', borderRadius:'50%', border:'none', padding:0, cursor:'pointer',
+            bornSt:{position:'relative', animation: born ? 'bornIn .55s '+E+' '+delay.toFixed(2)+'s both' : 'none', display:'flex', flexDirection:'column', alignItems:'center', gap:'.55cqmin'},
+            dotSt:{width:'9.2cqmin', height:'9.2cqmin', borderRadius:'50%', border:'none', padding:0, cursor:'pointer',
               pointerEvents:'auto',
               display:'flex', flexDirection:'column', alignItems:'center', justifyContent:'center', gap:'.15cqmin',
-              backgroundColor: hot ? 'var(--accent-color)' : 'rgba(255,255,255,.88)',
+              backgroundColor: hot ? 'var(--accent-color)' : '#FFFEFC',
               backgroundImage: hot ? 'none' : depth.highlight,
               border:'1.5px solid '+(hot ? 'var(--accent-color)' : 'rgba(184,92,56,.32)'),
               boxShadow: hot ? '0 0 2.6cqmin rgba(184,92,56,.35)' : depth.shadow,
               filter: depth.filter,
               transition:'background-color .3s '+E+', border-color .3s '+E+', box-shadow .3s '+E},
-            iconSt:{fontSize:'2.7cqmin', color: hot ? '#fff' : 'var(--accent-hover)', pointerEvents:'none', transition:'color .3s '+E},
-            siglaSt:{fontFamily:"'Sora',sans-serif", fontSize:'1.5cqmin', fontWeight:700, letterSpacing:'.02em',
-              color: hot ? 'rgba(255,255,255,.92)' : 'var(--text-secondary)', pointerEvents:'none', transition:'color .3s '+E},
-            nameSt:{fontFamily:"'Sora',sans-serif", fontSize: namesAlways ? '1.7cqmin' : '1.6cqmin', fontWeight: hot ? 700 : 600,
-              color: hot ? 'var(--accent-hover)' : 'var(--text-modal)', whiteSpace:'nowrap', pointerEvents:'none',
-              padding: namesAlways ? 0 : '.25cqmin .7cqmin', borderRadius:'999px',
-              background: namesAlways ? 'transparent' : 'rgba(255,255,255,.9)',
-              boxShadow: namesAlways ? 'none' : '0 2px 8px rgba(28,25,23,.1)',
-              animation: namesAlways ? 'none' : 'fd .2s '+E+' both', transition:'color .3s '+E}
+            iconSt:{fontSize:'4.3cqmin', color: hot ? '#fff' : 'var(--accent-hover)', pointerEvents:'none', transition:'color .3s '+E},
+            nameSt:{position:'absolute', top:'100%', left:'50%', transform:'translateX(-50%)', marginTop:'.7cqmin', fontFamily:"'Sora',sans-serif",
+              fontSize:'2.3cqmin', lineHeight:1.1, fontWeight:600, color: hot ? 'var(--accent-hover)' : 'var(--text-primary)', whiteSpace:'nowrap',
+              textShadow:'0 0 .7cqmin #FAF8F4, 0 0 .7cqmin #FAF8F4, 0 0 1.2cqmin #FAF8F4', pointerEvents:'none', transition:'color .3s '+E}
           };
         });
         return {
@@ -1495,9 +1492,13 @@ class Component extends DCLogic {
       });
       return {centerDbs, orbitRings};
     };
-    const centerSt = {position:'absolute', left:'50%', top:'50%', width:'0', height:'0'};
-    const solar1 = solar({born:true, names:false});
-    const solarBig = solar({born:true, names:true});
+    const centerSt = {position:'absolute', left:'50%', top:'50%', width:'0', height:'0', zIndex:2};
+    const solSt = {position:'absolute', left:0, top:0, transform:'translate(-50%,-50%)', width:'16cqmin', height:'16cqmin', borderRadius:'50%', boxSizing:'border-box',
+      display:'flex', flexDirection:'column', alignItems:'center', justifyContent:'center', gap:'.4cqmin', color:'#fff',
+      background:'radial-gradient(circle at 34% 28%, #DE8A62 0%, #B85C38 58%, #A04F2F 100%)',
+      boxShadow:'0 0 9cqmin rgba(222,138,98,.55), 0 0 2.4cqmin rgba(184,92,56,.35)', animation:'popc .8s cubic-bezier(.4,0,.2,1) .2s both'};
+    const solar1 = solar({born:true});
+    const solarBig = solar({born:true});
 
     const modules = MODULES.map((m, k) => ({n:k+1, name:m.name, who:m.who, one:m.one,
       open:() => this.setState({open:m.id}),
@@ -1548,7 +1549,7 @@ class Component extends DCLogic {
       s0:i===0, s1:i===1, s2:i===2, s7:i===7, sAfuera:i===8, sBases:i===10, sVender:i===11, s8:i===9, secOn, storyOn, modGridOn:!!s.modGrid, modBtnOn: i>=2 && i!==9 && !s.modGrid,
       chromeLogoOn: i!==0 && i!==9,
       orbStyle:orb(false),
-      excelCols, excelRows, excelTabs, centerSt, centerDbs:solar1.centerDbs, orbitRings:solar1.orbitRings,
+      excelCols, excelRows, excelTabs, centerSt, solSt, centerDbs:solar1.centerDbs, orbitRings:solar1.orbitRings,
       bigCenterDbs:solarBig.centerDbs, bigOrbitRings:solarBig.orbitRings,
       heroFlat:!!s.heroFlat, heroReal:!s.heroFlat,
       secBands,
